@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-05T14:43:27.918Z",
+  "updatedAt": "2026-12-05T14:43:36.646Z",
   "problems": [
     {
       "frontendId": "5",
@@ -204,6 +204,26 @@
           "path": "LeetCode/0151-reverse-words-in-a-string/0151-reverse-words-in-a-string.java",
           "sha": "cefa29a2cea79078b862231f1358e0d60d7039f8",
           "lastSyncedAt": "2026-12-05T14:41:34.121Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "205",
+      "title": "Isomorphic Strings",
+      "slug": "isomorphic-strings",
+      "problemName": "0205-isomorphic-strings",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/isomorphic-strings/",
+      "folderPath": "LeetCode/0205-isomorphic-strings/",
+      "readmePath": "LeetCode/0205-isomorphic-strings/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0205-isomorphic-strings.java",
+          "path": "LeetCode/0205-isomorphic-strings/0205-isomorphic-strings.java",
+          "sha": "73ee466cefb8d3e5a1a4b84059c4f94e1a60d30c",
+          "lastSyncedAt": "2026-12-05T14:43:36.646Z"
         }
       ]
     },
