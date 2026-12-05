@@ -5,8 +5,28 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-05T14:39:02.686Z",
+  "updatedAt": "2026-12-05T14:39:30.860Z",
   "problems": [
+    {
+      "frontendId": "4",
+      "title": "Median of Two Sorted Arrays",
+      "slug": "median-of-two-sorted-arrays",
+      "problemName": "0004-median-of-two-sorted-arrays",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/median-of-two-sorted-arrays/",
+      "folderPath": "LeetCode/0004-median-of-two-sorted-arrays/",
+      "readmePath": "LeetCode/0004-median-of-two-sorted-arrays/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0004-median-of-two-sorted-arrays.java",
+          "path": "LeetCode/0004-median-of-two-sorted-arrays/0004-median-of-two-sorted-arrays.java",
+          "sha": "414546fc1cdd9bb58f895c4db21b8aa3899c1e1e",
+          "lastSyncedAt": "2026-12-05T14:39:30.860Z"
+        }
+      ]
+    },
     {
       "frontendId": "27",
       "title": "Remove Element",
