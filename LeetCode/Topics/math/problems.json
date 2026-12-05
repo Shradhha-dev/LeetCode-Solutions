@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-05T14:35:47.975Z",
+  "updatedAt": "2026-12-05T14:35:56.960Z",
   "problems": [
     {
       "frontendId": "1295",
@@ -24,6 +24,26 @@
           "path": "LeetCode/1295-find-numbers-with-even-number-of-digits/1295-find-numbers-with-even-number-of-digits.java",
           "sha": "3d4a6c4c7e54197c13a4e8399a2658f46dc08893",
           "lastSyncedAt": "2026-12-05T14:35:47.975Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2520",
+      "title": "Count the Digits That Divide a Number",
+      "slug": "count-the-digits-that-divide-a-number",
+      "problemName": "2520-count-the-digits-that-divide-a-number",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/count-the-digits-that-divide-a-number/",
+      "folderPath": "LeetCode/2520-count-the-digits-that-divide-a-number/",
+      "readmePath": "LeetCode/2520-count-the-digits-that-divide-a-number/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "2520-count-the-digits-that-divide-a-number.java",
+          "path": "LeetCode/2520-count-the-digits-that-divide-a-number/2520-count-the-digits-that-divide-a-number.java",
+          "sha": "ca1529137f1e7ddd46fe79616967fb590215b4ef",
+          "lastSyncedAt": "2026-12-05T14:35:56.960Z"
         }
       ]
     }
