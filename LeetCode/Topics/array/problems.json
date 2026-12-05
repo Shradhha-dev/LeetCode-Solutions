@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-05T14:45:18.906Z",
+  "updatedAt": "2026-12-05T14:45:25.709Z",
   "problems": [
     {
       "frontendId": "4",
@@ -584,6 +584,26 @@
           "path": "LeetCode/1539-kth-missing-positive-number/1539-kth-missing-positive-number.java",
           "sha": "5d871db7963f72d8a74a0ab9c745ac8b705f4553",
           "lastSyncedAt": "2026-12-05T14:40:14.475Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1752",
+      "title": "Check if Array Is Sorted and Rotated",
+      "slug": "check-if-array-is-sorted-and-rotated",
+      "problemName": "1752-check-if-array-is-sorted-and-rotated",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/check-if-array-is-sorted-and-rotated/",
+      "folderPath": "LeetCode/1752-check-if-array-is-sorted-and-rotated/",
+      "readmePath": "LeetCode/1752-check-if-array-is-sorted-and-rotated/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1752-check-if-array-is-sorted-and-rotated.java",
+          "path": "LeetCode/1752-check-if-array-is-sorted-and-rotated/1752-check-if-array-is-sorted-and-rotated.java",
+          "sha": "85359727148c4cf6e9d9afcc9c3095258915182d",
+          "lastSyncedAt": "2026-12-05T14:45:25.709Z"
         }
       ]
     },
