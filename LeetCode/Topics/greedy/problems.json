@@ -5,7 +5,7 @@
     "name": "Greedy",
     "tagId": "17"
   },
-  "updatedAt": "2026-12-05T14:39:41.126Z",
+  "updatedAt": "2026-12-05T14:43:47.732Z",
   "problems": [
     {
       "frontendId": "410",
@@ -24,6 +24,26 @@
           "path": "LeetCode/0410-split-array-largest-sum/0410-split-array-largest-sum.java",
           "sha": "f17b582f8a38dff62f9beb2f7384bd4b469adc21",
           "lastSyncedAt": "2026-12-05T14:39:41.126Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1903",
+      "title": "Largest Odd Number in String",
+      "slug": "largest-odd-number-in-string",
+      "problemName": "1903-largest-odd-number-in-string",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/largest-odd-number-in-string/",
+      "folderPath": "LeetCode/1903-largest-odd-number-in-string/",
+      "readmePath": "LeetCode/1903-largest-odd-number-in-string/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1903-largest-odd-number-in-string.java",
+          "path": "LeetCode/1903-largest-odd-number-in-string/1903-largest-odd-number-in-string.java",
+          "sha": "42d51c9af7f386eaaff1a09dc69a55d3c669b9d1",
+          "lastSyncedAt": "2026-12-05T14:43:47.732Z"
         }
       ]
     }
