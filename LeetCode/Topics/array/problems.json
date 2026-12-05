@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-05T14:40:22.391Z",
+  "updatedAt": "2026-12-05T14:40:32.366Z",
   "problems": [
     {
       "frontendId": "4",
@@ -204,6 +204,26 @@
           "path": "LeetCode/1011-capacity-to-ship-packages-within-d-days/1011-capacity-to-ship-packages-within-d-days.java",
           "sha": "8873b37da0fda646dc1c8c1fd99aec69a6d4047e",
           "lastSyncedAt": "2026-12-05T14:40:22.391Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1283",
+      "title": "Find the Smallest Divisor Given a Threshold",
+      "slug": "find-the-smallest-divisor-given-a-threshold",
+      "problemName": "1283-find-the-smallest-divisor-given-a-threshold",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/find-the-smallest-divisor-given-a-threshold/",
+      "folderPath": "LeetCode/1283-find-the-smallest-divisor-given-a-threshold/",
+      "readmePath": "LeetCode/1283-find-the-smallest-divisor-given-a-threshold/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1283-find-the-smallest-divisor-given-a-threshold.java",
+          "path": "LeetCode/1283-find-the-smallest-divisor-given-a-threshold/1283-find-the-smallest-divisor-given-a-threshold.java",
+          "sha": "236d043e03a150ae4fa9e4cd75256a5b41e69d4c",
+          "lastSyncedAt": "2026-12-05T14:40:32.366Z"
         }
       ]
     },
