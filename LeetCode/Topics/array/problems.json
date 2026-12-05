@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-05T14:40:53.645Z",
+  "updatedAt": "2026-12-05T14:41:00.638Z",
   "problems": [
     {
       "frontendId": "4",
@@ -204,6 +204,26 @@
           "path": "LeetCode/0410-split-array-largest-sum/0410-split-array-largest-sum.java",
           "sha": "f17b582f8a38dff62f9beb2f7384bd4b469adc21",
           "lastSyncedAt": "2026-12-05T14:39:41.126Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "540",
+      "title": "Single Element in a Sorted Array",
+      "slug": "single-element-in-a-sorted-array",
+      "problemName": "0540-single-element-in-a-sorted-array",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/single-element-in-a-sorted-array/",
+      "folderPath": "LeetCode/0540-single-element-in-a-sorted-array/",
+      "readmePath": "LeetCode/0540-single-element-in-a-sorted-array/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0540-single-element-in-a-sorted-array.java",
+          "path": "LeetCode/0540-single-element-in-a-sorted-array/0540-single-element-in-a-sorted-array.java",
+          "sha": "2cad73e1f3aa13d6f0244e621495da84899b46fd",
+          "lastSyncedAt": "2026-12-05T14:41:00.638Z"
         }
       ]
     },
