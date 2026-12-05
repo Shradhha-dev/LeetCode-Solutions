@@ -5,7 +5,7 @@
     "name": "Binary Search",
     "tagId": "11"
   },
-  "updatedAt": "2026-12-05T14:39:41.126Z",
+  "updatedAt": "2026-12-05T14:40:14.475Z",
   "problems": [
     {
       "frontendId": "4",
@@ -64,6 +64,26 @@
           "path": "LeetCode/0410-split-array-largest-sum/0410-split-array-largest-sum.java",
           "sha": "f17b582f8a38dff62f9beb2f7384bd4b469adc21",
           "lastSyncedAt": "2026-12-05T14:39:41.126Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1539",
+      "title": "Kth Missing Positive Number",
+      "slug": "kth-missing-positive-number",
+      "problemName": "1539-kth-missing-positive-number",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/kth-missing-positive-number/",
+      "folderPath": "LeetCode/1539-kth-missing-positive-number/",
+      "readmePath": "LeetCode/1539-kth-missing-positive-number/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1539-kth-missing-positive-number.java",
+          "path": "LeetCode/1539-kth-missing-positive-number/1539-kth-missing-positive-number.java",
+          "sha": "5d871db7963f72d8a74a0ab9c745ac8b705f4553",
+          "lastSyncedAt": "2026-12-05T14:40:14.475Z"
         }
       ]
     }
