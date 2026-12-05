@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "dynamic-programming",
+    "name": "Dynamic Programming",
+    "tagId": "13"
+  },
+  "updatedAt": "2026-12-05T14:36:01.977Z",
+  "problems": [
+    {
+      "frontendId": "70",
+      "title": "Climbing Stairs",
+      "slug": "climbing-stairs",
+      "problemName": "0070-climbing-stairs",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/climbing-stairs/",
+      "folderPath": "LeetCode/0070-climbing-stairs/",
+      "readmePath": "LeetCode/0070-climbing-stairs/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0070-climbing-stairs.java",
+          "path": "LeetCode/0070-climbing-stairs/0070-climbing-stairs.java",
+          "sha": "78f4aa6078912cdd13ae306770501a522465f84f",
+          "lastSyncedAt": "2026-12-05T14:36:01.977Z"
+        }
+      ]
+    }
+  ]
+}
