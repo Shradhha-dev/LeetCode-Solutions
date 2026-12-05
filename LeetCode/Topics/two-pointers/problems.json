@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-12-05T14:41:44.308Z",
+  "updatedAt": "2026-12-05T14:44:52.966Z",
   "problems": [
     {
       "frontendId": "5",
@@ -64,6 +64,26 @@
           "path": "LeetCode/0028-find-the-index-of-the-first-occurrence-in-a-string/0028-find-the-index-of-the-first-occurrence-in-a-string.java",
           "sha": "74cba1a314754eb932e8ff2cfbe4d7f91b420caa",
           "lastSyncedAt": "2026-12-05T14:36:57.462Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "88",
+      "title": "Merge Sorted Array",
+      "slug": "merge-sorted-array",
+      "problemName": "0088-merge-sorted-array",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/merge-sorted-array/",
+      "folderPath": "LeetCode/0088-merge-sorted-array/",
+      "readmePath": "LeetCode/0088-merge-sorted-array/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0088-merge-sorted-array.java",
+          "path": "LeetCode/0088-merge-sorted-array/0088-merge-sorted-array.java",
+          "sha": "4e09f481b3e4e6e56374edab3e90032121d7fd10",
+          "lastSyncedAt": "2026-12-05T14:44:52.966Z"
         }
       ]
     },
