@@ -5,8 +5,28 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-05T14:46:14.395Z",
+  "updatedAt": "2026-12-05T14:46:31.154Z",
   "problems": [
+    {
+      "frontendId": "7",
+      "title": "Reverse Integer",
+      "slug": "reverse-integer",
+      "problemName": "0007-reverse-integer",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/reverse-integer/",
+      "folderPath": "LeetCode/0007-reverse-integer/",
+      "readmePath": "LeetCode/0007-reverse-integer/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0007-reverse-integer.java",
+          "path": "LeetCode/0007-reverse-integer/0007-reverse-integer.java",
+          "sha": "53b04f3c33c5153e04cb92485178f24c48ded060",
+          "lastSyncedAt": "2026-12-05T14:46:31.154Z"
+        }
+      ]
+    },
     {
       "frontendId": "9",
       "title": "Palindrome Number",
