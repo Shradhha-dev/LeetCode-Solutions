@@ -5,7 +5,7 @@
     "name": "Dynamic Programming",
     "tagId": "13"
   },
-  "updatedAt": "2026-12-05T14:36:01.977Z",
+  "updatedAt": "2026-12-05T14:39:41.126Z",
   "problems": [
     {
       "frontendId": "70",
@@ -24,6 +24,26 @@
           "path": "LeetCode/0070-climbing-stairs/0070-climbing-stairs.java",
           "sha": "78f4aa6078912cdd13ae306770501a522465f84f",
           "lastSyncedAt": "2026-12-05T14:36:01.977Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "410",
+      "title": "Split Array Largest Sum",
+      "slug": "split-array-largest-sum",
+      "problemName": "0410-split-array-largest-sum",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/split-array-largest-sum/",
+      "folderPath": "LeetCode/0410-split-array-largest-sum/",
+      "readmePath": "LeetCode/0410-split-array-largest-sum/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0410-split-array-largest-sum.java",
+          "path": "LeetCode/0410-split-array-largest-sum/0410-split-array-largest-sum.java",
+          "sha": "f17b582f8a38dff62f9beb2f7384bd4b469adc21",
+          "lastSyncedAt": "2026-12-05T14:39:41.126Z"
         }
       ]
     }
