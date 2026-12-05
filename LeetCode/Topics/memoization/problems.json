@@ -5,7 +5,7 @@
     "name": "Memoization",
     "tagId": "33"
   },
-  "updatedAt": "2026-12-05T14:36:01.977Z",
+  "updatedAt": "2026-12-05T14:52:13.568Z",
   "problems": [
     {
       "frontendId": "70",
@@ -23,7 +23,7 @@
           "filename": "0070-climbing-stairs.java",
           "path": "LeetCode/0070-climbing-stairs/0070-climbing-stairs.java",
           "sha": "78f4aa6078912cdd13ae306770501a522465f84f",
-          "lastSyncedAt": "2026-12-05T14:36:01.977Z"
+          "lastSyncedAt": "2026-12-05T14:52:13.568Z"
         }
       ]
     }
