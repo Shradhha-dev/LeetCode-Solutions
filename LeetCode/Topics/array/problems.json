@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-05T14:44:23.982Z",
+  "updatedAt": "2026-12-05T14:44:41.710Z",
   "problems": [
     {
       "frontendId": "4",
@@ -504,6 +504,26 @@
           "path": "LeetCode/1539-kth-missing-positive-number/1539-kth-missing-positive-number.java",
           "sha": "5d871db7963f72d8a74a0ab9c745ac8b705f4553",
           "lastSyncedAt": "2026-12-05T14:40:14.475Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3866",
+      "title": "First Unique Even Element",
+      "slug": "first-unique-even-element",
+      "problemName": "3866-first-unique-even-element",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/first-unique-even-element/",
+      "folderPath": "LeetCode/3866-first-unique-even-element/",
+      "readmePath": "LeetCode/3866-first-unique-even-element/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3866-first-unique-even-element.java",
+          "path": "LeetCode/3866-first-unique-even-element/3866-first-unique-even-element.java",
+          "sha": "9a2115f091c4416a9bf70da051cbe0d98c02a418",
+          "lastSyncedAt": "2026-12-05T14:44:41.710Z"
         }
       ]
     }
