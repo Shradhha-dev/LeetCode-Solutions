@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "primality-test",
+    "name": "Primality Test",
+    "tagId": "95392"
+  },
+  "updatedAt": "2026-12-05T14:38:11.366Z",
+  "problems": [
+    {
+      "frontendId": "204",
+      "title": "Count Primes",
+      "slug": "count-primes",
+      "problemName": "0204-count-primes",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/count-primes/",
+      "folderPath": "LeetCode/0204-count-primes/",
+      "readmePath": "LeetCode/0204-count-primes/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0204-count-primes.java",
+          "path": "LeetCode/0204-count-primes/0204-count-primes.java",
+          "sha": "9ce81d1b38a0e647034e2a7ac84c3418f8e42a20",
+          "lastSyncedAt": "2026-12-05T14:38:11.366Z"
+        }
+      ]
+    }
+  ]
+}
