@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-05T14:42:57.358Z",
+  "updatedAt": "2026-12-05T14:43:14.029Z",
   "problems": [
     {
       "frontendId": "5",
@@ -204,6 +204,26 @@
           "path": "LeetCode/0151-reverse-words-in-a-string/0151-reverse-words-in-a-string.java",
           "sha": "cefa29a2cea79078b862231f1358e0d60d7039f8",
           "lastSyncedAt": "2026-12-05T14:41:34.121Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "242",
+      "title": "Valid Anagram",
+      "slug": "valid-anagram",
+      "problemName": "0242-valid-anagram",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/valid-anagram/",
+      "folderPath": "LeetCode/0242-valid-anagram/",
+      "readmePath": "LeetCode/0242-valid-anagram/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0242-valid-anagram.java",
+          "path": "LeetCode/0242-valid-anagram/0242-valid-anagram.java",
+          "sha": "90ec439c9b3b9a771a5941b4549ab6e55acd8f92",
+          "lastSyncedAt": "2026-12-05T14:43:14.029Z"
         }
       ]
     },
