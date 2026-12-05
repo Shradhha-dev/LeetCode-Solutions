@@ -5,8 +5,28 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-05T14:37:46.952Z",
+  "updatedAt": "2026-12-05T14:38:00.974Z",
   "problems": [
+    {
+      "frontendId": "50",
+      "title": "Pow(x, n)",
+      "slug": "powx-n",
+      "problemName": "0050-powx-n",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/powx-n/",
+      "folderPath": "LeetCode/0050-powx-n/",
+      "readmePath": "LeetCode/0050-powx-n/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0050-powx-n.java",
+          "path": "LeetCode/0050-powx-n/0050-powx-n.java",
+          "sha": "f6e08f6c19c8c22e5f4e7743121ac6bc9b7106e4",
+          "lastSyncedAt": "2026-12-05T14:38:00.974Z"
+        }
+      ]
+    },
     {
       "frontendId": "66",
       "title": "Plus One",
