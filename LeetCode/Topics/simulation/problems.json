@@ -5,8 +5,28 @@
     "name": "Simulation",
     "tagId": "61055"
   },
-  "updatedAt": "2026-12-05T14:37:46.952Z",
+  "updatedAt": "2026-12-05T14:39:57.297Z",
   "problems": [
+    {
+      "frontendId": "54",
+      "title": "Spiral Matrix",
+      "slug": "spiral-matrix",
+      "problemName": "0054-spiral-matrix",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/spiral-matrix/",
+      "folderPath": "LeetCode/0054-spiral-matrix/",
+      "readmePath": "LeetCode/0054-spiral-matrix/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0054-spiral-matrix.java",
+          "path": "LeetCode/0054-spiral-matrix/0054-spiral-matrix.java",
+          "sha": "d28f036ae6dd05f442e8bc092738ed041c337313",
+          "lastSyncedAt": "2026-12-05T14:39:57.297Z"
+        }
+      ]
+    },
     {
       "frontendId": "67",
       "title": "Add Binary",
