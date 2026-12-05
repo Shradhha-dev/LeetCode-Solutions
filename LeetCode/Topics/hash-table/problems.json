@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-05T14:44:23.982Z",
+  "updatedAt": "2026-12-05T14:44:41.710Z",
   "problems": [
     {
       "frontendId": "13",
@@ -164,6 +164,26 @@
           "path": "LeetCode/1365-how-many-numbers-are-smaller-than-the-current-number/1365-how-many-numbers-are-smaller-than-the-current-number.java",
           "sha": "213258cd9164a5fcf6949c0f7ba6e3ca729aa1d7",
           "lastSyncedAt": "2026-12-05T14:35:27.403Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3866",
+      "title": "First Unique Even Element",
+      "slug": "first-unique-even-element",
+      "problemName": "3866-first-unique-even-element",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/first-unique-even-element/",
+      "folderPath": "LeetCode/3866-first-unique-even-element/",
+      "readmePath": "LeetCode/3866-first-unique-even-element/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3866-first-unique-even-element.java",
+          "path": "LeetCode/3866-first-unique-even-element/3866-first-unique-even-element.java",
+          "sha": "9a2115f091c4416a9bf70da051cbe0d98c02a418",
+          "lastSyncedAt": "2026-12-05T14:44:41.710Z"
         }
       ]
     }
