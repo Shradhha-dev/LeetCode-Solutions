@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-05T14:40:46.795Z",
+  "updatedAt": "2026-12-05T14:40:53.645Z",
   "problems": [
     {
       "frontendId": "4",
@@ -144,6 +144,26 @@
           "path": "LeetCode/0136-single-number/0136-single-number.java",
           "sha": "74aee81101aa08a1718a7be203a0bb2eef8cf886",
           "lastSyncedAt": "2026-12-05T14:39:02.686Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "162",
+      "title": "Find Peak Element",
+      "slug": "find-peak-element",
+      "problemName": "0162-find-peak-element",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/find-peak-element/",
+      "folderPath": "LeetCode/0162-find-peak-element/",
+      "readmePath": "LeetCode/0162-find-peak-element/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0162-find-peak-element.java",
+          "path": "LeetCode/0162-find-peak-element/0162-find-peak-element.java",
+          "sha": "fd974ac229f3f82e35b07f259d183946aab5064f",
+          "lastSyncedAt": "2026-12-05T14:40:53.645Z"
         }
       ]
     },
