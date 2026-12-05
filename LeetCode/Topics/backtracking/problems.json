@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "backtracking",
+    "name": "Backtracking",
+    "tagId": "14"
+  },
+  "updatedAt": "2026-12-05T14:38:49.998Z",
+  "problems": [
+    {
+      "frontendId": "78",
+      "title": "Subsets",
+      "slug": "subsets",
+      "problemName": "0078-subsets",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/subsets/",
+      "folderPath": "LeetCode/0078-subsets/",
+      "readmePath": "LeetCode/0078-subsets/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0078-subsets.java",
+          "path": "LeetCode/0078-subsets/0078-subsets.java",
+          "sha": "ae27f0e3e41f22a390538d7a41e7fbff019e95a9",
+          "lastSyncedAt": "2026-12-05T14:38:49.998Z"
+        }
+      ]
+    }
+  ]
+}
