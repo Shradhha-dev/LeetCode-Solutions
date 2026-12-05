@@ -5,7 +5,7 @@
     "name": "Bit Manipulation",
     "tagId": "19"
   },
-  "updatedAt": "2026-12-05T14:37:46.952Z",
+  "updatedAt": "2026-12-05T14:38:49.998Z",
   "problems": [
     {
       "frontendId": "67",
@@ -24,6 +24,26 @@
           "path": "LeetCode/0067-add-binary/0067-add-binary.java",
           "sha": "8afdd3aaaae6b2e2b6175aa8b4e49f5cd12ff9b4",
           "lastSyncedAt": "2026-12-05T14:37:46.952Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "78",
+      "title": "Subsets",
+      "slug": "subsets",
+      "problemName": "0078-subsets",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/subsets/",
+      "folderPath": "LeetCode/0078-subsets/",
+      "readmePath": "LeetCode/0078-subsets/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0078-subsets.java",
+          "path": "LeetCode/0078-subsets/0078-subsets.java",
+          "sha": "ae27f0e3e41f22a390538d7a41e7fbff019e95a9",
+          "lastSyncedAt": "2026-12-05T14:38:49.998Z"
         }
       ]
     }
