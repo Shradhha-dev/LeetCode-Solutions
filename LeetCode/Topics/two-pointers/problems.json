@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-12-05T14:45:10.644Z",
+  "updatedAt": "2026-12-05T14:45:18.906Z",
   "problems": [
     {
       "frontendId": "5",
@@ -24,6 +24,26 @@
           "path": "LeetCode/0005-longest-palindromic-substring/0005-longest-palindromic-substring.java",
           "sha": "c470a36aa8891367d85d9084bb361a6bd77b8a56",
           "lastSyncedAt": "2026-12-05T14:41:44.308Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "26",
+      "title": "Remove Duplicates from Sorted Array",
+      "slug": "remove-duplicates-from-sorted-array",
+      "problemName": "0026-remove-duplicates-from-sorted-array",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/remove-duplicates-from-sorted-array/",
+      "folderPath": "LeetCode/0026-remove-duplicates-from-sorted-array/",
+      "readmePath": "LeetCode/0026-remove-duplicates-from-sorted-array/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0026-remove-duplicates-from-sorted-array.java",
+          "path": "LeetCode/0026-remove-duplicates-from-sorted-array/0026-remove-duplicates-from-sorted-array.java",
+          "sha": "ad58410882e6847c4631c955faa2292b8b5bca8c",
+          "lastSyncedAt": "2026-12-05T14:45:18.906Z"
         }
       ]
     },
