@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-05T14:41:59.693Z",
+  "updatedAt": "2026-12-05T14:42:10.126Z",
   "problems": [
     {
       "frontendId": "5",
@@ -184,6 +184,26 @@
           "path": "LeetCode/0151-reverse-words-in-a-string/0151-reverse-words-in-a-string.java",
           "sha": "cefa29a2cea79078b862231f1358e0d60d7039f8",
           "lastSyncedAt": "2026-12-05T14:41:34.121Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1614",
+      "title": "Maximum Nesting Depth of the Parentheses",
+      "slug": "maximum-nesting-depth-of-the-parentheses",
+      "problemName": "1614-maximum-nesting-depth-of-the-parentheses",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/maximum-nesting-depth-of-the-parentheses/",
+      "folderPath": "LeetCode/1614-maximum-nesting-depth-of-the-parentheses/",
+      "readmePath": "LeetCode/1614-maximum-nesting-depth-of-the-parentheses/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1614-maximum-nesting-depth-of-the-parentheses.java",
+          "path": "LeetCode/1614-maximum-nesting-depth-of-the-parentheses/1614-maximum-nesting-depth-of-the-parentheses.java",
+          "sha": "0a76d88d43a97e26c73faf77a02c87dc356d170c",
+          "lastSyncedAt": "2026-12-05T14:42:10.126Z"
         }
       ]
     }
