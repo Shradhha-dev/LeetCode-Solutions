@@ -5,8 +5,28 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-05T14:36:17.029Z",
+  "updatedAt": "2026-12-05T14:36:32.113Z",
   "problems": [
+    {
+      "frontendId": "6",
+      "title": "Zigzag Conversion",
+      "slug": "zigzag-conversion",
+      "problemName": "0006-zigzag-conversion",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/zigzag-conversion/",
+      "folderPath": "LeetCode/0006-zigzag-conversion/",
+      "readmePath": "LeetCode/0006-zigzag-conversion/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0006-zigzag-conversion.java",
+          "path": "LeetCode/0006-zigzag-conversion/0006-zigzag-conversion.java",
+          "sha": "aa09eca53c84d8c620097cd949cd6249015f2c02",
+          "lastSyncedAt": "2026-12-05T14:36:32.113Z"
+        }
+      ]
+    },
     {
       "frontendId": "49",
       "title": "Group Anagrams",
