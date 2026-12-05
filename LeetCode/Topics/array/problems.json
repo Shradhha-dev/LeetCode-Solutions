@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-05T14:41:00.638Z",
+  "updatedAt": "2026-12-05T14:41:08.293Z",
   "problems": [
     {
       "frontendId": "4",
@@ -124,6 +124,26 @@
           "path": "LeetCode/0078-subsets/0078-subsets.java",
           "sha": "ae27f0e3e41f22a390538d7a41e7fbff019e95a9",
           "lastSyncedAt": "2026-12-05T14:38:49.998Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "81",
+      "title": "Search in Rotated Sorted Array II",
+      "slug": "search-in-rotated-sorted-array-ii",
+      "problemName": "0081-search-in-rotated-sorted-array-ii",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/search-in-rotated-sorted-array-ii/",
+      "folderPath": "LeetCode/0081-search-in-rotated-sorted-array-ii/",
+      "readmePath": "LeetCode/0081-search-in-rotated-sorted-array-ii/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0081-search-in-rotated-sorted-array-ii.java",
+          "path": "LeetCode/0081-search-in-rotated-sorted-array-ii/0081-search-in-rotated-sorted-array-ii.java",
+          "sha": "374c9d933d985b279581f72fd3460ac83b357534",
+          "lastSyncedAt": "2026-12-05T14:41:08.293Z"
         }
       ]
     },
