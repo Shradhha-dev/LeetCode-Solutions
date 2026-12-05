@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "simulation",
+    "name": "Simulation",
+    "tagId": "61055"
+  },
+  "updatedAt": "2026-12-05T14:37:46.952Z",
+  "problems": [
+    {
+      "frontendId": "67",
+      "title": "Add Binary",
+      "slug": "add-binary",
+      "problemName": "0067-add-binary",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/add-binary/",
+      "folderPath": "LeetCode/0067-add-binary/",
+      "readmePath": "LeetCode/0067-add-binary/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0067-add-binary.java",
+          "path": "LeetCode/0067-add-binary/0067-add-binary.java",
+          "sha": "8afdd3aaaae6b2e2b6175aa8b4e49f5cd12ff9b4",
+          "lastSyncedAt": "2026-12-05T14:37:46.952Z"
+        }
+      ]
+    }
+  ]
+}
