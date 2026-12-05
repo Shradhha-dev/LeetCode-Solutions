@@ -5,7 +5,7 @@
     "name": "Recursion",
     "tagId": "31"
   },
-  "updatedAt": "2026-12-05T14:38:00.974Z",
+  "updatedAt": "2026-12-05T14:39:21.758Z",
   "problems": [
     {
       "frontendId": "50",
@@ -24,6 +24,26 @@
           "path": "LeetCode/0050-powx-n/0050-powx-n.java",
           "sha": "f6e08f6c19c8c22e5f4e7743121ac6bc9b7106e4",
           "lastSyncedAt": "2026-12-05T14:38:00.974Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "231",
+      "title": "Power of Two",
+      "slug": "power-of-two",
+      "problemName": "0231-power-of-two",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/power-of-two/",
+      "folderPath": "LeetCode/0231-power-of-two/",
+      "readmePath": "LeetCode/0231-power-of-two/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0231-power-of-two.java",
+          "path": "LeetCode/0231-power-of-two/0231-power-of-two.java",
+          "sha": "6a1bf848dca8e803e01a40514087b5ab542aa439",
+          "lastSyncedAt": "2026-12-05T14:39:21.758Z"
         }
       ]
     }
