@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-05T14:45:31.543Z",
+  "updatedAt": "2026-12-05T14:45:42.407Z",
   "problems": [
     {
       "frontendId": "4",
@@ -624,6 +624,26 @@
           "path": "LeetCode/1752-check-if-array-is-sorted-and-rotated/1752-check-if-array-is-sorted-and-rotated.java",
           "sha": "85359727148c4cf6e9d9afcc9c3095258915182d",
           "lastSyncedAt": "2026-12-05T14:45:25.709Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3833",
+      "title": "Count Dominant Indices",
+      "slug": "count-dominant-indices",
+      "problemName": "3833-count-dominant-indices",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/count-dominant-indices/",
+      "folderPath": "LeetCode/3833-count-dominant-indices/",
+      "readmePath": "LeetCode/3833-count-dominant-indices/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3833-count-dominant-indices.java",
+          "path": "LeetCode/3833-count-dominant-indices/3833-count-dominant-indices.java",
+          "sha": "5e8f2fef7d992515a14aad8ee023fcb1a82abec0",
+          "lastSyncedAt": "2026-12-05T14:45:42.407Z"
         }
       ]
     },
