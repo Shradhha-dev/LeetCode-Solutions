@@ -5,7 +5,7 @@
     "name": "Bit Manipulation",
     "tagId": "19"
   },
-  "updatedAt": "2026-12-05T14:39:21.758Z",
+  "updatedAt": "2026-12-05T14:44:23.982Z",
   "problems": [
     {
       "frontendId": "29",
@@ -104,6 +104,26 @@
           "path": "LeetCode/0231-power-of-two/0231-power-of-two.java",
           "sha": "6a1bf848dca8e803e01a40514087b5ab542aa439",
           "lastSyncedAt": "2026-12-05T14:39:21.758Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "268",
+      "title": "Missing Number",
+      "slug": "missing-number",
+      "problemName": "0268-missing-number",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/missing-number/",
+      "folderPath": "LeetCode/0268-missing-number/",
+      "readmePath": "LeetCode/0268-missing-number/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0268-missing-number.java",
+          "path": "LeetCode/0268-missing-number/0268-missing-number.java",
+          "sha": "bebecefede5c175f9667be586008399f8e82e819",
+          "lastSyncedAt": "2026-12-05T14:44:23.982Z"
         }
       ]
     },
