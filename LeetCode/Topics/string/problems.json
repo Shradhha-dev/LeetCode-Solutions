@@ -5,8 +5,28 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-05T14:41:34.121Z",
+  "updatedAt": "2026-12-05T14:41:44.308Z",
   "problems": [
+    {
+      "frontendId": "5",
+      "title": "Longest Palindromic Substring",
+      "slug": "longest-palindromic-substring",
+      "problemName": "0005-longest-palindromic-substring",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/longest-palindromic-substring/",
+      "folderPath": "LeetCode/0005-longest-palindromic-substring/",
+      "readmePath": "LeetCode/0005-longest-palindromic-substring/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0005-longest-palindromic-substring.java",
+          "path": "LeetCode/0005-longest-palindromic-substring/0005-longest-palindromic-substring.java",
+          "sha": "c470a36aa8891367d85d9084bb361a6bd77b8a56",
+          "lastSyncedAt": "2026-12-05T14:41:44.308Z"
+        }
+      ]
+    },
     {
       "frontendId": "6",
       "title": "Zigzag Conversion",
