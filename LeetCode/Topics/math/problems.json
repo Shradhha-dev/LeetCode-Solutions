@@ -5,8 +5,28 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-05T14:39:21.758Z",
+  "updatedAt": "2026-12-05T14:41:59.693Z",
   "problems": [
+    {
+      "frontendId": "13",
+      "title": "Roman to Integer",
+      "slug": "roman-to-integer",
+      "problemName": "0013-roman-to-integer",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/roman-to-integer/",
+      "folderPath": "LeetCode/0013-roman-to-integer/",
+      "readmePath": "LeetCode/0013-roman-to-integer/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0013-roman-to-integer.java",
+          "path": "LeetCode/0013-roman-to-integer/0013-roman-to-integer.java",
+          "sha": "ae303eb5f7dbe7bcf36fe384222271e9770e2199",
+          "lastSyncedAt": "2026-12-05T14:41:59.693Z"
+        }
+      ]
+    },
     {
       "frontendId": "29",
       "title": "Divide Two Integers",
