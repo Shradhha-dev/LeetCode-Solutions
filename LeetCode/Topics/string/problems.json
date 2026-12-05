@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-05T14:43:58.874Z",
+  "updatedAt": "2026-12-05T14:46:24.667Z",
   "problems": [
     {
       "frontendId": "5",
@@ -44,6 +44,26 @@
           "path": "LeetCode/0006-zigzag-conversion/0006-zigzag-conversion.java",
           "sha": "aa09eca53c84d8c620097cd949cd6249015f2c02",
           "lastSyncedAt": "2026-12-05T14:36:32.113Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "8",
+      "title": "String to Integer (atoi)",
+      "slug": "string-to-integer-atoi",
+      "problemName": "0008-string-to-integer-atoi",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/string-to-integer-atoi/",
+      "folderPath": "LeetCode/0008-string-to-integer-atoi/",
+      "readmePath": "LeetCode/0008-string-to-integer-atoi/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0008-string-to-integer-atoi.java",
+          "path": "LeetCode/0008-string-to-integer-atoi/0008-string-to-integer-atoi.java",
+          "sha": "6bc9d18d80db703bba899d88a6f0f3da647a8226",
+          "lastSyncedAt": "2026-12-05T14:46:24.667Z"
         }
       ]
     },
