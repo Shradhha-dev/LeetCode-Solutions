@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-05T14:53:32.570Z",
+  "updatedAt": "2026-12-06T19:23:30.502Z",
   "problems": [
     {
       "frontendId": "1",
@@ -604,6 +604,26 @@
           "path": "LeetCode/1365-how-many-numbers-are-smaller-than-the-current-number/1365-how-many-numbers-are-smaller-than-the-current-number.java",
           "sha": "213258cd9164a5fcf6949c0f7ba6e3ca729aa1d7",
           "lastSyncedAt": "2026-12-05T14:51:54.567Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1480",
+      "title": "Running Sum of 1d Array",
+      "slug": "running-sum-of-1d-array",
+      "problemName": "1480-running-sum-of-1d-array",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/running-sum-of-1d-array/",
+      "folderPath": "LeetCode/1480-running-sum-of-1d-array/",
+      "readmePath": "LeetCode/1480-running-sum-of-1d-array/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1480-running-sum-of-1d-array.java",
+          "path": "LeetCode/1480-running-sum-of-1d-array/1480-running-sum-of-1d-array.java",
+          "sha": "142111777ca26dad6e8ba1d374e567c9877e4d61",
+          "lastSyncedAt": "2026-12-06T19:23:30.502Z"
         }
       ]
     },
