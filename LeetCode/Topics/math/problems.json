@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-07T17:33:18.098Z",
+  "updatedAt": "2026-12-07T17:33:23.019Z",
   "problems": [
     {
       "frontendId": "2",
@@ -263,7 +263,7 @@
           "filename": "0231-power-of-two.java",
           "path": "LeetCode/0231-power-of-two/0231-power-of-two.java",
           "sha": "6a1bf848dca8e803e01a40514087b5ab542aa439",
-          "lastSyncedAt": "2026-12-07T17:26:57.896Z"
+          "lastSyncedAt": "2026-12-07T17:33:23.019Z"
         }
       ]
     },
