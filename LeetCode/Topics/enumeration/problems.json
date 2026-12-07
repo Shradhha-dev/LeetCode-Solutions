@@ -5,7 +5,7 @@
     "name": "Enumeration",
     "tagId": "61066"
   },
-  "updatedAt": "2026-12-07T17:32:41.832Z",
+  "updatedAt": "2026-12-07T17:37:23.730Z",
   "problems": [
     {
       "frontendId": "204",
@@ -43,7 +43,7 @@
           "filename": "3833-count-dominant-indices.java",
           "path": "LeetCode/3833-count-dominant-indices/3833-count-dominant-indices.java",
           "sha": "5e8f2fef7d992515a14aad8ee023fcb1a82abec0",
-          "lastSyncedAt": "2026-12-05T14:45:42.407Z"
+          "lastSyncedAt": "2026-12-07T17:37:23.730Z"
         }
       ]
     }
