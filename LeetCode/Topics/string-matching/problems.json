@@ -5,7 +5,7 @@
     "name": "String Matching",
     "tagId": "61052"
   },
-  "updatedAt": "2026-12-07T17:19:22.511Z",
+  "updatedAt": "2026-12-07T17:25:29.160Z",
   "problems": [
     {
       "frontendId": "28",
@@ -23,7 +23,7 @@
           "filename": "0028-find-the-index-of-the-first-occurrence-in-a-string.java",
           "path": "LeetCode/0028-find-the-index-of-the-first-occurrence-in-a-string/0028-find-the-index-of-the-first-occurrence-in-a-string.java",
           "sha": "74cba1a314754eb932e8ff2cfbe4d7f91b420caa",
-          "lastSyncedAt": "2026-12-07T17:19:22.511Z"
+          "lastSyncedAt": "2026-12-07T17:25:29.160Z"
         }
       ]
     },
