@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-07T17:37:52.168Z",
+  "updatedAt": "2026-12-07T18:19:10.281Z",
   "problems": [
     {
       "frontendId": "3",
@@ -384,6 +384,26 @@
           "path": "LeetCode/1903-largest-odd-number-in-string/1903-largest-odd-number-in-string.java",
           "sha": "42d51c9af7f386eaaff1a09dc69a55d3c669b9d1",
           "lastSyncedAt": "2026-12-07T17:36:04.610Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2114",
+      "title": "Maximum Number of Words Found in Sentences",
+      "slug": "maximum-number-of-words-found-in-sentences",
+      "problemName": "2114-maximum-number-of-words-found-in-sentences",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/maximum-number-of-words-found-in-sentences/",
+      "folderPath": "LeetCode/2114-maximum-number-of-words-found-in-sentences/",
+      "readmePath": "LeetCode/2114-maximum-number-of-words-found-in-sentences/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "2114-maximum-number-of-words-found-in-sentences.java",
+          "path": "LeetCode/2114-maximum-number-of-words-found-in-sentences/2114-maximum-number-of-words-found-in-sentences.java",
+          "sha": "27ff6f742c7925fd69fcfd3c02b947553acd0f17",
+          "lastSyncedAt": "2026-12-07T18:19:10.281Z"
         }
       ]
     }
