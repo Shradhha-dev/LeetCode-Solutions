@@ -5,7 +5,7 @@
     "name": "Binary Search",
     "tagId": "11"
   },
-  "updatedAt": "2026-12-07T17:27:32.880Z",
+  "updatedAt": "2026-12-07T17:27:38.093Z",
   "problems": [
     {
       "frontendId": "4",
@@ -243,7 +243,7 @@
           "filename": "1011-capacity-to-ship-packages-within-d-days.java",
           "path": "LeetCode/1011-capacity-to-ship-packages-within-d-days/1011-capacity-to-ship-packages-within-d-days.java",
           "sha": "8873b37da0fda646dc1c8c1fd99aec69a6d4047e",
-          "lastSyncedAt": "2026-12-05T14:40:22.391Z"
+          "lastSyncedAt": "2026-12-07T17:27:38.093Z"
         }
       ]
     },
