@@ -5,7 +5,7 @@
     "name": "Bracket Sequences",
     "tagId": "122055"
   },
-  "updatedAt": "2026-12-05T14:53:09.359Z",
+  "updatedAt": "2026-12-07T17:19:43.439Z",
   "problems": [
     {
       "frontendId": "20",
@@ -23,7 +23,7 @@
           "filename": "0020-valid-parentheses.java",
           "path": "LeetCode/0020-valid-parentheses/0020-valid-parentheses.java",
           "sha": "1e2636f065ce5a168c4e7d6eef1e9aa09f8b932f",
-          "lastSyncedAt": "2026-12-05T14:53:09.359Z"
+          "lastSyncedAt": "2026-12-07T17:19:43.439Z"
         }
       ]
     },
