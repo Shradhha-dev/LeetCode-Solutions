@@ -5,7 +5,7 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 65 | 36 | 27 | 2 |
+| 66 | 37 | 27 | 2 |
 
 ## Activity
 
@@ -28,14 +28,14 @@ Contains topicwise list of solved problems.
 | 2026-11-30 | 2 |
 | 2026-12-02 | 1 |
 | 2026-12-04 | 3 |
-| 2026-12-07 | 3 |
+| 2026-12-07 | 4 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 38 | 58% |
-| String | 20 | 31% |
+| Array | 39 | 59% |
+| String | 20 | 30% |
 | Math | 17 | 26% |
 | Binary Search | 15 | 23% |
 | Hash Table | 11 | 17% |
@@ -49,7 +49,7 @@ Contains topicwise list of solved problems.
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 38 |
+| [Array](Topics/array/) | 39 |
 | [Backtracking](Topics/backtracking/) | 1 |
 | [Binary Search](Topics/binary-search/) | 15 |
 | [Bit Manipulation](Topics/bit-manipulation/) | 7 |
