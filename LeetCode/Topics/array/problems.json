@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-07T18:19:10.281Z",
+  "updatedAt": "2026-12-07T18:26:18.970Z",
   "problems": [
     {
       "frontendId": "1",
@@ -604,6 +604,26 @@
           "path": "LeetCode/1365-how-many-numbers-are-smaller-than-the-current-number/1365-how-many-numbers-are-smaller-than-the-current-number.java",
           "sha": "213258cd9164a5fcf6949c0f7ba6e3ca729aa1d7",
           "lastSyncedAt": "2026-12-07T17:31:03.063Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1470",
+      "title": "Shuffle the Array",
+      "slug": "shuffle-the-array",
+      "problemName": "1470-shuffle-the-array",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/shuffle-the-array/",
+      "folderPath": "LeetCode/1470-shuffle-the-array/",
+      "readmePath": "LeetCode/1470-shuffle-the-array/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1470-shuffle-the-array.java",
+          "path": "LeetCode/1470-shuffle-the-array/1470-shuffle-the-array.java",
+          "sha": "dd493a94cee52c277a45517c1ff9dac12c8c4987",
+          "lastSyncedAt": "2026-12-07T18:26:18.970Z"
         }
       ]
     },
