@@ -5,7 +5,7 @@
     "name": "Bit Manipulation",
     "tagId": "19"
   },
-  "updatedAt": "2026-12-07T17:33:10.056Z",
+  "updatedAt": "2026-12-07T17:33:15.657Z",
   "problems": [
     {
       "frontendId": "29",
@@ -143,7 +143,7 @@
           "filename": "2220-minimum-bit-flips-to-convert-number.java",
           "path": "LeetCode/2220-minimum-bit-flips-to-convert-number/2220-minimum-bit-flips-to-convert-number.java",
           "sha": "27512590ae6c476f17eb1eb0566a7df5fe3820d0",
-          "lastSyncedAt": "2026-12-07T17:26:50.174Z"
+          "lastSyncedAt": "2026-12-07T17:33:15.657Z"
         }
       ]
     }
