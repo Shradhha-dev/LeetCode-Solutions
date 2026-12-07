@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-07T17:36:19.172Z",
+  "updatedAt": "2026-12-07T17:36:27.398Z",
   "problems": [
     {
       "frontendId": "1",
@@ -143,7 +143,7 @@
           "filename": "0268-missing-number.java",
           "path": "LeetCode/0268-missing-number/0268-missing-number.java",
           "sha": "bebecefede5c175f9667be586008399f8e82e819",
-          "lastSyncedAt": "2026-12-07T17:30:02.756Z"
+          "lastSyncedAt": "2026-12-07T17:36:27.398Z"
         }
       ]
     },
