@@ -5,7 +5,7 @@
     "name": "Bit Manipulation",
     "tagId": "19"
   },
-  "updatedAt": "2026-12-07T17:26:50.174Z",
+  "updatedAt": "2026-12-07T17:26:52.485Z",
   "problems": [
     {
       "frontendId": "29",
@@ -23,7 +23,7 @@
           "filename": "0029-divide-two-integers.java",
           "path": "LeetCode/0029-divide-two-integers/0029-divide-two-integers.java",
           "sha": "423f0b444bd1224147220dd046cc786c90ec00da",
-          "lastSyncedAt": "2026-12-07T17:20:55.102Z"
+          "lastSyncedAt": "2026-12-07T17:26:52.485Z"
         }
       ]
     },
