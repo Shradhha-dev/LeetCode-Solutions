@@ -5,7 +5,7 @@
     "name": "Binary Search",
     "tagId": "11"
   },
-  "updatedAt": "2026-12-07T17:27:11.911Z",
+  "updatedAt": "2026-12-07T17:27:32.880Z",
   "problems": [
     {
       "frontendId": "4",
@@ -303,7 +303,7 @@
           "filename": "1539-kth-missing-positive-number.java",
           "path": "LeetCode/1539-kth-missing-positive-number/1539-kth-missing-positive-number.java",
           "sha": "5d871db7963f72d8a74a0ab9c745ac8b705f4553",
-          "lastSyncedAt": "2026-12-05T14:40:14.475Z"
+          "lastSyncedAt": "2026-12-07T17:27:32.880Z"
         }
       ]
     }
