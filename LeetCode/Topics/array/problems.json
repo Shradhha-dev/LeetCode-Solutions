@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-07T17:37:23.730Z",
+  "updatedAt": "2026-12-07T17:37:29.271Z",
   "problems": [
     {
       "frontendId": "1",
@@ -383,7 +383,7 @@
           "filename": "0215-kth-largest-element-in-an-array.java",
           "path": "LeetCode/0215-kth-largest-element-in-an-array/0215-kth-largest-element-in-an-array.java",
           "sha": "c33dfea1f90d8424f0e90510bc9ad6990d39f4f0",
-          "lastSyncedAt": "2026-12-05T14:45:52.025Z"
+          "lastSyncedAt": "2026-12-07T17:37:29.271Z"
         }
       ]
     },
