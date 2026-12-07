@@ -5,7 +5,7 @@
     "name": "Backtracking",
     "tagId": "14"
   },
-  "updatedAt": "2026-12-07T17:20:35.876Z",
+  "updatedAt": "2026-12-07T17:26:38.077Z",
   "problems": [
     {
       "frontendId": "78",
@@ -23,7 +23,7 @@
           "filename": "0078-subsets.java",
           "path": "LeetCode/0078-subsets/0078-subsets.java",
           "sha": "ae27f0e3e41f22a390538d7a41e7fbff019e95a9",
-          "lastSyncedAt": "2026-12-07T17:20:35.876Z"
+          "lastSyncedAt": "2026-12-07T17:26:38.077Z"
         }
       ]
     }
