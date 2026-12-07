@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-07T17:24:46.107Z",
+  "updatedAt": "2026-12-07T17:25:02.422Z",
   "problems": [
     {
       "frontendId": "1",
@@ -183,7 +183,7 @@
           "filename": "0049-group-anagrams.java",
           "path": "LeetCode/0049-group-anagrams/0049-group-anagrams.java",
           "sha": "81e525e7c358de0670c21fd8c68d1f8fbbd7b7db",
-          "lastSyncedAt": "2026-12-07T17:18:53.699Z"
+          "lastSyncedAt": "2026-12-07T17:25:02.422Z"
         }
       ]
     },
