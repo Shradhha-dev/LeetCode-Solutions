@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-07T17:32:41.832Z",
+  "updatedAt": "2026-12-07T17:33:18.098Z",
   "problems": [
     {
       "frontendId": "2",
@@ -103,7 +103,7 @@
           "filename": "0029-divide-two-integers.java",
           "path": "LeetCode/0029-divide-two-integers/0029-divide-two-integers.java",
           "sha": "423f0b444bd1224147220dd046cc786c90ec00da",
-          "lastSyncedAt": "2026-12-07T17:26:52.485Z"
+          "lastSyncedAt": "2026-12-07T17:33:18.098Z"
         }
       ]
     },
