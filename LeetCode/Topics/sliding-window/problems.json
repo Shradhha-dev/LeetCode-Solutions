@@ -5,7 +5,7 @@
     "name": "Sliding Window",
     "tagId": "55821"
   },
-  "updatedAt": "2026-12-10T12:51:07.663Z",
+  "updatedAt": "2026-12-10T13:07:02.169Z",
   "problems": [
     {
       "frontendId": "3",
@@ -23,7 +23,7 @@
           "filename": "0003-longest-substring-without-repeating-characters.java",
           "path": "LeetCode/0003-longest-substring-without-repeating-characters/0003-longest-substring-without-repeating-characters.java",
           "sha": "561a3b8300982fbf7859dbd5a378e43efaed731e",
-          "lastSyncedAt": "2026-12-10T12:51:07.663Z"
+          "lastSyncedAt": "2026-12-10T13:07:02.169Z"
         }
       ]
     }
