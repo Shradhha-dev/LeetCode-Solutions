@@ -5,7 +5,7 @@
     "name": "Binary Search",
     "tagId": "11"
   },
-  "updatedAt": "2026-12-10T12:47:04.446Z",
+  "updatedAt": "2026-12-10T12:47:09.558Z",
   "problems": [
     {
       "frontendId": "4",
@@ -263,7 +263,7 @@
           "filename": "1283-find-the-smallest-divisor-given-a-threshold.java",
           "path": "LeetCode/1283-find-the-smallest-divisor-given-a-threshold/1283-find-the-smallest-divisor-given-a-threshold.java",
           "sha": "236d043e03a150ae4fa9e4cd75256a5b41e69d4c",
-          "lastSyncedAt": "2026-12-10T12:32:36.093Z"
+          "lastSyncedAt": "2026-12-10T12:47:09.558Z"
         }
       ]
     },
