@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-10T13:06:12.742Z",
+  "updatedAt": "2026-12-10T13:06:18.397Z",
   "problems": [
     {
       "frontendId": "1",
@@ -743,7 +743,7 @@
           "filename": "1752-check-if-array-is-sorted-and-rotated.java",
           "path": "LeetCode/1752-check-if-array-is-sorted-and-rotated/1752-check-if-array-is-sorted-and-rotated.java",
           "sha": "85359727148c4cf6e9d9afcc9c3095258915182d",
-          "lastSyncedAt": "2026-12-10T12:50:27.505Z"
+          "lastSyncedAt": "2026-12-10T13:06:18.397Z"
         }
       ]
     },
