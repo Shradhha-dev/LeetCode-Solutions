@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-10T13:18:49.596Z",
+  "updatedAt": "2026-12-10T13:18:55.145Z",
   "problems": [
     {
       "frontendId": "1",
@@ -643,7 +643,7 @@
           "filename": "1389-create-target-array-in-the-given-order.java",
           "path": "LeetCode/1389-create-target-array-in-the-given-order/1389-create-target-array-in-the-given-order.java",
           "sha": "86befff94ce61e9c6bcdaf4a59ca484637231c48",
-          "lastSyncedAt": "2026-12-10T13:09:07.238Z"
+          "lastSyncedAt": "2026-12-10T13:18:55.145Z"
         }
       ]
     },
