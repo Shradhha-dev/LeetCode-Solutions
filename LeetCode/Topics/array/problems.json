@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-10T12:36:50.764Z",
+  "updatedAt": "2026-12-10T12:43:25.908Z",
   "problems": [
     {
       "frontendId": "1",
@@ -623,7 +623,7 @@
           "filename": "1470-shuffle-the-array.java",
           "path": "LeetCode/1470-shuffle-the-array/1470-shuffle-the-array.java",
           "sha": "dd493a94cee52c277a45517c1ff9dac12c8c4987",
-          "lastSyncedAt": "2026-12-10T12:28:54.074Z"
+          "lastSyncedAt": "2026-12-10T12:43:25.908Z"
         }
       ]
     },
