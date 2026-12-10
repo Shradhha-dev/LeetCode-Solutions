@@ -5,7 +5,7 @@
     "name": "Bracket Sequences",
     "tagId": "122055"
   },
-  "updatedAt": "2026-12-10T12:45:08.495Z",
+  "updatedAt": "2026-12-10T12:48:20.018Z",
   "problems": [
     {
       "frontendId": "20",
@@ -63,7 +63,7 @@
           "filename": "1614-maximum-nesting-depth-of-the-parentheses.java",
           "path": "LeetCode/1614-maximum-nesting-depth-of-the-parentheses/1614-maximum-nesting-depth-of-the-parentheses.java",
           "sha": "0a76d88d43a97e26c73faf77a02c87dc356d170c",
-          "lastSyncedAt": "2026-12-10T12:33:48.480Z"
+          "lastSyncedAt": "2026-12-10T12:48:20.018Z"
         }
       ]
     }
