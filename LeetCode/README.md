@@ -5,7 +5,7 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 69 | 40 | 27 | 2 |
+| 70 | 41 | 27 | 2 |
 
 ## Activity
 
@@ -28,28 +28,28 @@ Contains topicwise list of solved problems.
 | 2026-12-02 | 1 |
 | 2026-12-04 | 3 |
 | 2026-12-07 | 4 |
-| 2026-12-10 | 3 |
+| 2026-12-10 | 4 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 40 | 58% |
-| String | 22 | 32% |
-| Math | 17 | 25% |
-| Binary Search | 15 | 22% |
+| Array | 41 | 59% |
+| String | 22 | 31% |
+| Math | 17 | 24% |
+| Binary Search | 15 | 21% |
 | Hash Table | 11 | 16% |
 | Two Pointers | 9 | 13% |
 | Bit Manipulation | 7 | 10% |
 | Sorting | 7 | 10% |
+| Prefix Sum | 4 | 6% |
 | Bracket Sequences | 3 | 4% |
-| Dynamic Programming | 3 | 4% |
 
 ## Topics
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 40 |
+| [Array](Topics/array/) | 41 |
 | [Backtracking](Topics/backtracking/) | 1 |
 | [Binary Search](Topics/binary-search/) | 15 |
 | [Bit Manipulation](Topics/bit-manipulation/) | 7 |
@@ -72,7 +72,7 @@ Contains topicwise list of solved problems.
 | [Memoization](Topics/memoization/) | 1 |
 | [Newton's Method](Topics/newtons-method/) | 1 |
 | [Number Theory](Topics/number-theory/) | 1 |
-| [Prefix Sum](Topics/prefix-sum/) | 3 |
+| [Prefix Sum](Topics/prefix-sum/) | 4 |
 | [Primality Test](Topics/primality-test/) | 1 |
 | [Prime Number Sieve](Topics/prime-number-sieve/) | 1 |
 | [Quickselect](Topics/quickselect/) | 1 |
