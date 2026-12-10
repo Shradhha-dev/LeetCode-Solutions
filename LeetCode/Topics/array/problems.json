@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-10T13:40:26.010Z",
+  "updatedAt": "2026-12-10T13:40:42.595Z",
   "problems": [
     {
       "frontendId": "1",
@@ -843,7 +843,7 @@
           "filename": "3866-first-unique-even-element.java",
           "path": "LeetCode/3866-first-unique-even-element/3866-first-unique-even-element.java",
           "sha": "9a2115f091c4416a9bf70da051cbe0d98c02a418",
-          "lastSyncedAt": "2026-12-10T13:25:25.201Z"
+          "lastSyncedAt": "2026-12-10T13:40:42.595Z"
         }
       ]
     }
