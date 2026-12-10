@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-10T12:47:49.341Z",
+  "updatedAt": "2026-12-10T12:48:32.494Z",
   "problems": [
     {
       "frontendId": "1",
@@ -604,6 +604,26 @@
           "path": "LeetCode/1365-how-many-numbers-are-smaller-than-the-current-number/1365-how-many-numbers-are-smaller-than-the-current-number.java",
           "sha": "213258cd9164a5fcf6949c0f7ba6e3ca729aa1d7",
           "lastSyncedAt": "2026-12-10T12:43:46.922Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1389",
+      "title": "Create Target Array in the Given Order",
+      "slug": "create-target-array-in-the-given-order",
+      "problemName": "1389-create-target-array-in-the-given-order",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/create-target-array-in-the-given-order/",
+      "folderPath": "LeetCode/1389-create-target-array-in-the-given-order/",
+      "readmePath": "LeetCode/1389-create-target-array-in-the-given-order/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1389-create-target-array-in-the-given-order.java",
+          "path": "LeetCode/1389-create-target-array-in-the-given-order/1389-create-target-array-in-the-given-order.java",
+          "sha": "86befff94ce61e9c6bcdaf4a59ca484637231c48",
+          "lastSyncedAt": "2026-12-10T12:48:32.494Z"
         }
       ]
     },
