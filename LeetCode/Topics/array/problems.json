@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-10T13:06:22.244Z",
+  "updatedAt": "2026-12-10T13:06:30.376Z",
   "problems": [
     {
       "frontendId": "1",
@@ -783,7 +783,7 @@
           "filename": "3833-count-dominant-indices.java",
           "path": "LeetCode/3833-count-dominant-indices/3833-count-dominant-indices.java",
           "sha": "5e8f2fef7d992515a14aad8ee023fcb1a82abec0",
-          "lastSyncedAt": "2026-12-10T12:50:38.871Z"
+          "lastSyncedAt": "2026-12-10T13:06:30.376Z"
         }
       ]
     },
