@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-10T12:29:07.160Z",
+  "updatedAt": "2026-12-10T12:29:12.820Z",
   "problems": [
     {
       "frontendId": "1",
@@ -603,7 +603,7 @@
           "filename": "1365-how-many-numbers-are-smaller-than-the-current-number.java",
           "path": "LeetCode/1365-how-many-numbers-are-smaller-than-the-current-number/1365-how-many-numbers-are-smaller-than-the-current-number.java",
           "sha": "213258cd9164a5fcf6949c0f7ba6e3ca729aa1d7",
-          "lastSyncedAt": "2026-12-07T17:31:03.063Z"
+          "lastSyncedAt": "2026-12-10T12:29:12.820Z"
         }
       ]
     },
