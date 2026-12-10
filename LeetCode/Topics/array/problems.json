@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-10T13:23:16.301Z",
+  "updatedAt": "2026-12-10T13:23:21.171Z",
   "problems": [
     {
       "frontendId": "1",
@@ -503,7 +503,7 @@
           "filename": "0704-binary-search.java",
           "path": "LeetCode/0704-binary-search/0704-binary-search.java",
           "sha": "c5848d09bf5520191076502b265f0a395be82ddb",
-          "lastSyncedAt": "2026-12-10T13:14:20.159Z"
+          "lastSyncedAt": "2026-12-10T13:23:21.171Z"
         }
       ]
     },
