@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-10T13:36:22.409Z",
+  "updatedAt": "2026-12-10T13:36:42.167Z",
   "problems": [
     {
       "frontendId": "1",
@@ -243,7 +243,7 @@
           "filename": "0078-subsets.java",
           "path": "LeetCode/0078-subsets/0078-subsets.java",
           "sha": "ae27f0e3e41f22a390538d7a41e7fbff019e95a9",
-          "lastSyncedAt": "2026-12-10T13:21:33.000Z"
+          "lastSyncedAt": "2026-12-10T13:36:42.167Z"
         }
       ]
     },
