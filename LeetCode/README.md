@@ -5,17 +5,16 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 66 | 37 | 27 | 2 |
+| 67 | 38 | 27 | 2 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 1 days | 5 days | 39 |
+| 1 days | 5 days | 40 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-07-01 | 1 |
 | 2026-07-02 | 1 |
 | 2026-07-06 | 2 |
 | 2026-07-07 | 1 |
@@ -29,21 +28,22 @@ Contains topicwise list of solved problems.
 | 2026-12-02 | 1 |
 | 2026-12-04 | 3 |
 | 2026-12-07 | 4 |
+| 2026-12-10 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 39 | 59% |
-| String | 20 | 30% |
-| Math | 17 | 26% |
-| Binary Search | 15 | 23% |
-| Hash Table | 11 | 17% |
-| Two Pointers | 9 | 14% |
-| Bit Manipulation | 7 | 11% |
-| Sorting | 7 | 11% |
-| Bracket Sequences | 3 | 5% |
-| Dynamic Programming | 3 | 5% |
+| Array | 39 | 58% |
+| String | 21 | 31% |
+| Math | 17 | 25% |
+| Binary Search | 15 | 22% |
+| Hash Table | 11 | 16% |
+| Two Pointers | 9 | 13% |
+| Bit Manipulation | 7 | 10% |
+| Sorting | 7 | 10% |
+| Bracket Sequences | 3 | 4% |
+| Dynamic Programming | 3 | 4% |
 
 ## Topics
 
@@ -82,7 +82,7 @@ Contains topicwise list of solved problems.
 | [Sliding Window](Topics/sliding-window/) | 1 |
 | [Sorting](Topics/sorting/) | 7 |
 | [Stack](Topics/stack/) | 3 |
-| [String](Topics/string/) | 20 |
+| [String](Topics/string/) | 21 |
 | [String Matching](Topics/string-matching/) | 2 |
 | [Trie](Topics/trie/) | 1 |
 | [Two Pointers](Topics/two-pointers/) | 9 |
