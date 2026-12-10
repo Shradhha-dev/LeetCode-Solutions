@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-10T13:25:25.201Z",
+  "updatedAt": "2026-12-10T13:26:44.352Z",
   "problems": [
     {
       "frontendId": "1",
@@ -43,7 +43,7 @@
           "filename": "0003-longest-substring-without-repeating-characters.java",
           "path": "LeetCode/0003-longest-substring-without-repeating-characters/0003-longest-substring-without-repeating-characters.java",
           "sha": "561a3b8300982fbf7859dbd5a378e43efaed731e",
-          "lastSyncedAt": "2026-12-10T13:17:48.175Z"
+          "lastSyncedAt": "2026-12-10T13:26:44.352Z"
         }
       ]
     },
