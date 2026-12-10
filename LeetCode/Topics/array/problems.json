@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-10T13:46:24.286Z",
+  "updatedAt": "2026-12-10T13:46:30.043Z",
   "problems": [
     {
       "frontendId": "1",
@@ -703,7 +703,7 @@
           "filename": "1480-running-sum-of-1d-array.java",
           "path": "LeetCode/1480-running-sum-of-1d-array/1480-running-sum-of-1d-array.java",
           "sha": "142111777ca26dad6e8ba1d374e567c9877e4d61",
-          "lastSyncedAt": "2026-12-10T13:34:30.365Z"
+          "lastSyncedAt": "2026-12-10T13:46:30.043Z"
         }
       ]
     },
