@@ -5,7 +5,7 @@
     "name": "Prefix Sum",
     "tagId": "61068"
   },
-  "updatedAt": "2026-12-10T13:16:07.499Z",
+  "updatedAt": "2026-12-10T13:18:49.596Z",
   "problems": [
     {
       "frontendId": "410",
@@ -63,7 +63,7 @@
           "filename": "0724-find-pivot-index.java",
           "path": "LeetCode/0724-find-pivot-index/0724-find-pivot-index.java",
           "sha": "6cff0796d95fe5c2d79040d47fe5bb268d767859",
-          "lastSyncedAt": "2026-12-10T13:10:47.913Z"
+          "lastSyncedAt": "2026-12-10T13:18:49.596Z"
         }
       ]
     },
