@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-07T18:19:10.281Z",
+  "updatedAt": "2026-12-10T12:28:13.825Z",
   "problems": [
     {
       "frontendId": "3",
@@ -364,6 +364,26 @@
           "path": "LeetCode/1614-maximum-nesting-depth-of-the-parentheses/1614-maximum-nesting-depth-of-the-parentheses.java",
           "sha": "0a76d88d43a97e26c73faf77a02c87dc356d170c",
           "lastSyncedAt": "2026-12-07T17:35:17.904Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1678",
+      "title": "Goal Parser Interpretation",
+      "slug": "goal-parser-interpretation",
+      "problemName": "1678-goal-parser-interpretation",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/goal-parser-interpretation/",
+      "folderPath": "LeetCode/1678-goal-parser-interpretation/",
+      "readmePath": "LeetCode/1678-goal-parser-interpretation/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1678-goal-parser-interpretation.java",
+          "path": "LeetCode/1678-goal-parser-interpretation/1678-goal-parser-interpretation.java",
+          "sha": "430dc76e1eb11585fe9f289eb17f723712556d62",
+          "lastSyncedAt": "2026-12-10T12:28:13.825Z"
         }
       ]
     },
