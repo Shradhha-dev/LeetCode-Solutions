@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-10T12:28:42.509Z",
+  "updatedAt": "2026-12-10T12:28:50.709Z",
   "problems": [
     {
       "frontendId": "3",
@@ -344,6 +344,26 @@
           "path": "LeetCode/1021-remove-outermost-parentheses/1021-remove-outermost-parentheses.java",
           "sha": "f28e5d62172a0631c5dc93464ba35d8521c7dcab",
           "lastSyncedAt": "2026-12-07T17:36:12.239Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1108",
+      "title": "Defanging an IP Address",
+      "slug": "defanging-an-ip-address",
+      "problemName": "1108-defanging-an-ip-address",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/defanging-an-ip-address/",
+      "folderPath": "LeetCode/1108-defanging-an-ip-address/",
+      "readmePath": "LeetCode/1108-defanging-an-ip-address/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1108-defanging-an-ip-address.java",
+          "path": "LeetCode/1108-defanging-an-ip-address/1108-defanging-an-ip-address.java",
+          "sha": "6d31ae046001962a5bcf75628ac96dd963cdc758",
+          "lastSyncedAt": "2026-12-10T12:28:50.709Z"
         }
       ]
     },
