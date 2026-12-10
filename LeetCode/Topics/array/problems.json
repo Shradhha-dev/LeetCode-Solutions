@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-10T13:02:26.998Z",
+  "updatedAt": "2026-12-10T13:02:32.708Z",
   "problems": [
     {
       "frontendId": "1",
@@ -563,7 +563,7 @@
           "filename": "1283-find-the-smallest-divisor-given-a-threshold.java",
           "path": "LeetCode/1283-find-the-smallest-divisor-given-a-threshold/1283-find-the-smallest-divisor-given-a-threshold.java",
           "sha": "236d043e03a150ae4fa9e4cd75256a5b41e69d4c",
-          "lastSyncedAt": "2026-12-10T12:47:09.558Z"
+          "lastSyncedAt": "2026-12-10T13:02:32.708Z"
         }
       ]
     },
