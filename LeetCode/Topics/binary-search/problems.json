@@ -5,7 +5,7 @@
     "name": "Binary Search",
     "tagId": "11"
   },
-  "updatedAt": "2026-12-10T13:02:52.789Z",
+  "updatedAt": "2026-12-10T13:02:59.326Z",
   "problems": [
     {
       "frontendId": "4",
@@ -183,7 +183,7 @@
           "filename": "0540-single-element-in-a-sorted-array.java",
           "path": "LeetCode/0540-single-element-in-a-sorted-array/0540-single-element-in-a-sorted-array.java",
           "sha": "2cad73e1f3aa13d6f0244e621495da84899b46fd",
-          "lastSyncedAt": "2026-12-10T12:47:28.470Z"
+          "lastSyncedAt": "2026-12-10T13:02:59.326Z"
         }
       ]
     },
