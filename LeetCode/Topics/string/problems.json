@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-10T12:30:24.083Z",
+  "updatedAt": "2026-12-10T12:30:27.679Z",
   "problems": [
     {
       "frontendId": "3",
@@ -143,7 +143,7 @@
           "filename": "0020-valid-parentheses.java",
           "path": "LeetCode/0020-valid-parentheses/0020-valid-parentheses.java",
           "sha": "1e2636f065ce5a168c4e7d6eef1e9aa09f8b932f",
-          "lastSyncedAt": "2026-12-07T17:32:12.988Z"
+          "lastSyncedAt": "2026-12-10T12:30:27.679Z"
         }
       ]
     },
