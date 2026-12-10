@@ -5,7 +5,7 @@
     "name": "Counting",
     "tagId": "61062"
   },
-  "updatedAt": "2026-12-10T13:25:25.201Z",
+  "updatedAt": "2026-12-10T13:39:14.122Z",
   "problems": [
     {
       "frontendId": "451",
@@ -23,7 +23,7 @@
           "filename": "0451-sort-characters-by-frequency.java",
           "path": "LeetCode/0451-sort-characters-by-frequency/0451-sort-characters-by-frequency.java",
           "sha": "4ac439ed539cc29d7b223a2354f636a2134825fb",
-          "lastSyncedAt": "2026-12-10T13:23:57.951Z"
+          "lastSyncedAt": "2026-12-10T13:39:14.122Z"
         }
       ]
     },
