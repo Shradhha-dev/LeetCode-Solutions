@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-10T12:33:38.682Z",
+  "updatedAt": "2026-12-10T12:33:56.685Z",
   "problems": [
     {
       "frontendId": "1",
@@ -163,7 +163,7 @@
           "filename": "0451-sort-characters-by-frequency.java",
           "path": "LeetCode/0451-sort-characters-by-frequency/0451-sort-characters-by-frequency.java",
           "sha": "4ac439ed539cc29d7b223a2354f636a2134825fb",
-          "lastSyncedAt": "2026-12-07T17:35:25.471Z"
+          "lastSyncedAt": "2026-12-10T12:33:56.685Z"
         }
       ]
     },
