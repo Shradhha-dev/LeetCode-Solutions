@@ -5,7 +5,7 @@
     "name": "Binary Search",
     "tagId": "11"
   },
-  "updatedAt": "2026-12-10T13:03:26.219Z",
+  "updatedAt": "2026-12-10T13:05:22.936Z",
   "problems": [
     {
       "frontendId": "4",
@@ -143,7 +143,7 @@
           "filename": "0268-missing-number.java",
           "path": "LeetCode/0268-missing-number/0268-missing-number.java",
           "sha": "bebecefede5c175f9667be586008399f8e82e819",
-          "lastSyncedAt": "2026-12-10T12:49:39.108Z"
+          "lastSyncedAt": "2026-12-10T13:05:22.936Z"
         }
       ]
     },
