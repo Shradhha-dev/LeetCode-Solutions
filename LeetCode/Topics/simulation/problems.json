@@ -5,7 +5,7 @@
     "name": "Simulation",
     "tagId": "61055"
   },
-  "updatedAt": "2026-12-10T12:46:48.507Z",
+  "updatedAt": "2026-12-10T12:48:32.494Z",
   "problems": [
     {
       "frontendId": "54",
@@ -44,6 +44,26 @@
           "path": "LeetCode/0067-add-binary/0067-add-binary.java",
           "sha": "8afdd3aaaae6b2e2b6175aa8b4e49f5cd12ff9b4",
           "lastSyncedAt": "2026-12-10T12:45:23.369Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1389",
+      "title": "Create Target Array in the Given Order",
+      "slug": "create-target-array-in-the-given-order",
+      "problemName": "1389-create-target-array-in-the-given-order",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/create-target-array-in-the-given-order/",
+      "folderPath": "LeetCode/1389-create-target-array-in-the-given-order/",
+      "readmePath": "LeetCode/1389-create-target-array-in-the-given-order/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1389-create-target-array-in-the-given-order.java",
+          "path": "LeetCode/1389-create-target-array-in-the-given-order/1389-create-target-array-in-the-given-order.java",
+          "sha": "86befff94ce61e9c6bcdaf4a59ca484637231c48",
+          "lastSyncedAt": "2026-12-10T12:48:32.494Z"
         }
       ]
     }
