@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-10T12:34:56.784Z",
+  "updatedAt": "2026-12-10T12:35:05.268Z",
   "problems": [
     {
       "frontendId": "1",
@@ -403,7 +403,7 @@
           "filename": "0268-missing-number.java",
           "path": "LeetCode/0268-missing-number/0268-missing-number.java",
           "sha": "bebecefede5c175f9667be586008399f8e82e819",
-          "lastSyncedAt": "2026-12-07T17:36:27.398Z"
+          "lastSyncedAt": "2026-12-10T12:35:05.268Z"
         }
       ]
     },
