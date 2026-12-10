@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-10T12:29:28.585Z",
+  "updatedAt": "2026-12-10T12:29:31.565Z",
   "problems": [
     {
       "frontendId": "2",
@@ -203,7 +203,7 @@
           "filename": "0070-climbing-stairs.java",
           "path": "LeetCode/0070-climbing-stairs/0070-climbing-stairs.java",
           "sha": "78f4aa6078912cdd13ae306770501a522465f84f",
-          "lastSyncedAt": "2026-12-07T17:31:21.664Z"
+          "lastSyncedAt": "2026-12-10T12:29:31.565Z"
         }
       ]
     },
