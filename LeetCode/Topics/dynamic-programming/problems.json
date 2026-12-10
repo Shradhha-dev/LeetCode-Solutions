@@ -5,7 +5,7 @@
     "name": "Dynamic Programming",
     "tagId": "13"
   },
-  "updatedAt": "2026-12-10T13:22:08.625Z",
+  "updatedAt": "2026-12-10T13:23:31.622Z",
   "problems": [
     {
       "frontendId": "5",
@@ -23,7 +23,7 @@
           "filename": "0005-longest-palindromic-substring.java",
           "path": "LeetCode/0005-longest-palindromic-substring/0005-longest-palindromic-substring.java",
           "sha": "c470a36aa8891367d85d9084bb361a6bd77b8a56",
-          "lastSyncedAt": "2026-12-10T13:14:31.568Z"
+          "lastSyncedAt": "2026-12-10T13:23:31.622Z"
         }
       ]
     },
