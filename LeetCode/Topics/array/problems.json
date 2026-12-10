@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-10T13:24:14.081Z",
+  "updatedAt": "2026-12-10T13:24:45.334Z",
   "problems": [
     {
       "frontendId": "1",
@@ -384,6 +384,26 @@
           "path": "LeetCode/0215-kth-largest-element-in-an-array/0215-kth-largest-element-in-an-array.java",
           "sha": "c33dfea1f90d8424f0e90510bc9ad6990d39f4f0",
           "lastSyncedAt": "2026-12-10T13:17:23.492Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "217",
+      "title": "Contains Duplicate",
+      "slug": "contains-duplicate",
+      "problemName": "0217-contains-duplicate",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/contains-duplicate/",
+      "folderPath": "LeetCode/0217-contains-duplicate/",
+      "readmePath": "LeetCode/0217-contains-duplicate/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0217-contains-duplicate.java",
+          "path": "LeetCode/0217-contains-duplicate/0217-contains-duplicate.java",
+          "sha": "c219fe60fb1ac07339f96c3f172e5171b52168ff",
+          "lastSyncedAt": "2026-12-10T13:24:45.334Z"
         }
       ]
     },
