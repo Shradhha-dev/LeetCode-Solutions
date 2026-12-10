@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-10T13:41:04.925Z",
+  "updatedAt": "2026-12-10T13:41:14.455Z",
   "problems": [
     {
       "frontendId": "1",
@@ -103,7 +103,7 @@
           "filename": "0026-remove-duplicates-from-sorted-array.java",
           "path": "LeetCode/0026-remove-duplicates-from-sorted-array/0026-remove-duplicates-from-sorted-array.java",
           "sha": "ad58410882e6847c4631c955faa2292b8b5bca8c",
-          "lastSyncedAt": "2026-12-10T13:25:55.614Z"
+          "lastSyncedAt": "2026-12-10T13:41:14.455Z"
         }
       ]
     },
