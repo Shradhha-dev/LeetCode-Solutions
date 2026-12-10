@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-10T13:46:46.444Z",
+  "updatedAt": "2026-12-10T13:46:53.495Z",
   "problems": [
     {
       "frontendId": "2",
@@ -343,7 +343,7 @@
           "filename": "2520-count-the-digits-that-divide-a-number.java",
           "path": "LeetCode/2520-count-the-digits-that-divide-a-number/2520-count-the-digits-that-divide-a-number.java",
           "sha": "ca1529137f1e7ddd46fe79616967fb590215b4ef",
-          "lastSyncedAt": "2026-12-10T13:34:50.242Z"
+          "lastSyncedAt": "2026-12-10T13:46:53.495Z"
         }
       ]
     }
