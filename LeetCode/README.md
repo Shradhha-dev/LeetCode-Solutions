@@ -38,12 +38,12 @@ Contains topicwise list of solved problems.
 | String | 22 | 31% |
 | Math | 17 | 24% |
 | Binary Search | 15 | 21% |
-| Hash Table | 12 | 17% |
+| Hash Table | 11 | 16% |
 | Two Pointers | 9 | 13% |
-| Sorting | 8 | 11% |
 | Bit Manipulation | 7 | 10% |
+| Sorting | 7 | 10% |
+| Prefix Sum | 4 | 6% |
 | Bracket Sequences | 3 | 4% |
-| Dynamic Programming | 3 | 4% |
 
 ## Topics
 
