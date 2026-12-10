@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-10T13:19:24.286Z",
+  "updatedAt": "2026-12-10T13:19:55.052Z",
   "problems": [
     {
       "frontendId": "1",
@@ -83,7 +83,7 @@
           "filename": "0049-group-anagrams.java",
           "path": "LeetCode/0049-group-anagrams/0049-group-anagrams.java",
           "sha": "81e525e7c358de0670c21fd8c68d1f8fbbd7b7db",
-          "lastSyncedAt": "2026-12-10T13:10:18.509Z"
+          "lastSyncedAt": "2026-12-10T13:19:55.052Z"
         }
       ]
     },
