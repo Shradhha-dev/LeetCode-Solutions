@@ -5,7 +5,7 @@
     "name": "Binary Search",
     "tagId": "11"
   },
-  "updatedAt": "2026-12-10T13:49:14.621Z",
+  "updatedAt": "2026-12-10T13:49:23.924Z",
   "problems": [
     {
       "frontendId": "4",
@@ -163,7 +163,7 @@
           "filename": "0410-split-array-largest-sum.java",
           "path": "LeetCode/0410-split-array-largest-sum/0410-split-array-largest-sum.java",
           "sha": "f17b582f8a38dff62f9beb2f7384bd4b469adc21",
-          "lastSyncedAt": "2026-12-10T13:37:20.254Z"
+          "lastSyncedAt": "2026-12-10T13:49:23.924Z"
         }
       ]
     },
