@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-11T16:32:56.050Z",
+  "updatedAt": "2026-12-11T16:34:44.341Z",
   "problems": [
     {
       "frontendId": "3",
@@ -324,6 +324,26 @@
           "path": "LeetCode/0387-first-unique-character-in-a-string/0387-first-unique-character-in-a-string.java",
           "sha": "0598c89093ccda0df8f0833443a6ce74f053f751",
           "lastSyncedAt": "2026-12-11T16:32:56.050Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "392",
+      "title": "Is Subsequence",
+      "slug": "is-subsequence",
+      "problemName": "0392-is-subsequence",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/is-subsequence/",
+      "folderPath": "LeetCode/0392-is-subsequence/",
+      "readmePath": "LeetCode/0392-is-subsequence/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0392-is-subsequence.java",
+          "path": "LeetCode/0392-is-subsequence/0392-is-subsequence.java",
+          "sha": "44bd07e6bc03cd52194dfec1a2ea067a91d892f3",
+          "lastSyncedAt": "2026-12-11T16:34:44.341Z"
         }
       ]
     },
