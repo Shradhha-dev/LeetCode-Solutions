@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-10T13:49:38.158Z",
+  "updatedAt": "2026-12-11T16:30:01.679Z",
   "problems": [
     {
       "frontendId": "1",
@@ -403,7 +403,7 @@
           "filename": "0217-contains-duplicate.java",
           "path": "LeetCode/0217-contains-duplicate/0217-contains-duplicate.java",
           "sha": "c219fe60fb1ac07339f96c3f172e5171b52168ff",
-          "lastSyncedAt": "2026-12-10T13:45:44.351Z"
+          "lastSyncedAt": "2026-12-11T16:30:01.679Z"
         }
       ]
     },
