@@ -5,7 +5,7 @@
     "name": "Dynamic Programming",
     "tagId": "13"
   },
-  "updatedAt": "2026-12-10T13:49:23.924Z",
+  "updatedAt": "2026-12-11T16:34:44.341Z",
   "problems": [
     {
       "frontendId": "5",
@@ -44,6 +44,26 @@
           "path": "LeetCode/0070-climbing-stairs/0070-climbing-stairs.java",
           "sha": "78f4aa6078912cdd13ae306770501a522465f84f",
           "lastSyncedAt": "2026-12-10T13:46:57.380Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "392",
+      "title": "Is Subsequence",
+      "slug": "is-subsequence",
+      "problemName": "0392-is-subsequence",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/is-subsequence/",
+      "folderPath": "LeetCode/0392-is-subsequence/",
+      "readmePath": "LeetCode/0392-is-subsequence/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0392-is-subsequence.java",
+          "path": "LeetCode/0392-is-subsequence/0392-is-subsequence.java",
+          "sha": "44bd07e6bc03cd52194dfec1a2ea067a91d892f3",
+          "lastSyncedAt": "2026-12-11T16:34:44.341Z"
         }
       ]
     },
