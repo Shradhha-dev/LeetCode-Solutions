@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-11T16:29:55.938Z",
+  "updatedAt": "2026-12-11T16:30:21.552Z",
   "problems": [
     {
       "frontendId": "3",
@@ -443,7 +443,7 @@
           "filename": "1678-goal-parser-interpretation.java",
           "path": "LeetCode/1678-goal-parser-interpretation/1678-goal-parser-interpretation.java",
           "sha": "430dc76e1eb11585fe9f289eb17f723712556d62",
-          "lastSyncedAt": "2026-12-10T13:46:08.330Z"
+          "lastSyncedAt": "2026-12-11T16:30:21.552Z"
         }
       ]
     },
