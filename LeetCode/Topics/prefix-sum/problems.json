@@ -5,7 +5,7 @@
     "name": "Prefix Sum",
     "tagId": "61068"
   },
-  "updatedAt": "2026-12-11T16:30:10.096Z",
+  "updatedAt": "2026-12-11T16:30:41.723Z",
   "problems": [
     {
       "frontendId": "410",
@@ -83,7 +83,7 @@
           "filename": "1480-running-sum-of-1d-array.java",
           "path": "LeetCode/1480-running-sum-of-1d-array/1480-running-sum-of-1d-array.java",
           "sha": "142111777ca26dad6e8ba1d374e567c9877e4d61",
-          "lastSyncedAt": "2026-12-10T13:46:30.043Z"
+          "lastSyncedAt": "2026-12-11T16:30:41.723Z"
         }
       ]
     }
