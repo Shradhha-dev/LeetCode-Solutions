@@ -5,7 +5,7 @@
     "name": "Dynamic Programming",
     "tagId": "13"
   },
-  "updatedAt": "2026-12-11T16:34:44.341Z",
+  "updatedAt": "2026-12-15T13:24:29.597Z",
   "problems": [
     {
       "frontendId": "5",
@@ -24,6 +24,26 @@
           "path": "LeetCode/0005-longest-palindromic-substring/0005-longest-palindromic-substring.java",
           "sha": "c470a36aa8891367d85d9084bb361a6bd77b8a56",
           "lastSyncedAt": "2026-12-10T13:38:46.225Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "53",
+      "title": "Maximum Subarray",
+      "slug": "maximum-subarray",
+      "problemName": "0053-maximum-subarray",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/maximum-subarray/",
+      "folderPath": "LeetCode/0053-maximum-subarray/",
+      "readmePath": "LeetCode/0053-maximum-subarray/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0053-maximum-subarray.java",
+          "path": "LeetCode/0053-maximum-subarray/0053-maximum-subarray.java",
+          "sha": "9b305ace7991a064764cd8b1776af0757b7f4f92",
+          "lastSyncedAt": "2026-12-15T13:24:29.597Z"
         }
       ]
     },
