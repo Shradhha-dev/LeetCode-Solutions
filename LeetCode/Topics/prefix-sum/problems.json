@@ -5,8 +5,28 @@
     "name": "Prefix Sum",
     "tagId": "61068"
   },
-  "updatedAt": "2026-12-11T16:30:41.723Z",
+  "updatedAt": "2026-12-16T12:30:59.873Z",
   "problems": [
+    {
+      "frontendId": "209",
+      "title": "Minimum Size Subarray Sum",
+      "slug": "minimum-size-subarray-sum",
+      "problemName": "0209-minimum-size-subarray-sum",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-size-subarray-sum/",
+      "folderPath": "LeetCode/0209-minimum-size-subarray-sum/",
+      "readmePath": "LeetCode/0209-minimum-size-subarray-sum/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0209-minimum-size-subarray-sum.java",
+          "path": "LeetCode/0209-minimum-size-subarray-sum/0209-minimum-size-subarray-sum.java",
+          "sha": "1cf84ea001e5e4ae1b569ccd40c10f5435acbde6",
+          "lastSyncedAt": "2026-12-16T12:30:59.873Z"
+        }
+      ]
+    },
     {
       "frontendId": "410",
       "title": "Split Array Largest Sum",
