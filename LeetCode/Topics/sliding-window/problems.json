@@ -5,7 +5,7 @@
     "name": "Sliding Window",
     "tagId": "55821"
   },
-  "updatedAt": "2026-12-17T13:03:10.171Z",
+  "updatedAt": "2026-12-17T13:30:22.223Z",
   "problems": [
     {
       "frontendId": "3",
@@ -64,6 +64,26 @@
           "path": "LeetCode/0424-longest-repeating-character-replacement/0424-longest-repeating-character-replacement.java",
           "sha": "f3cd32a8288a609afe6ee357e55f2fa7103a421d",
           "lastSyncedAt": "2026-12-16T13:39:08.583Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "438",
+      "title": "Find All Anagrams in a String",
+      "slug": "find-all-anagrams-in-a-string",
+      "problemName": "0438-find-all-anagrams-in-a-string",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/find-all-anagrams-in-a-string/",
+      "folderPath": "LeetCode/0438-find-all-anagrams-in-a-string/",
+      "readmePath": "LeetCode/0438-find-all-anagrams-in-a-string/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0438-find-all-anagrams-in-a-string.java",
+          "path": "LeetCode/0438-find-all-anagrams-in-a-string/0438-find-all-anagrams-in-a-string.java",
+          "sha": "7e3aba85dd98ff3debbc4c2f9f8191be006e3292",
+          "lastSyncedAt": "2026-12-17T13:30:22.223Z"
         }
       ]
     },
