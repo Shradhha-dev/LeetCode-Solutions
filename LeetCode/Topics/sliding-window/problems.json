@@ -5,7 +5,7 @@
     "name": "Sliding Window",
     "tagId": "55821"
   },
-  "updatedAt": "2026-12-16T13:39:08.583Z",
+  "updatedAt": "2026-12-17T13:03:10.171Z",
   "problems": [
     {
       "frontendId": "3",
@@ -64,6 +64,26 @@
           "path": "LeetCode/0424-longest-repeating-character-replacement/0424-longest-repeating-character-replacement.java",
           "sha": "f3cd32a8288a609afe6ee357e55f2fa7103a421d",
           "lastSyncedAt": "2026-12-16T13:39:08.583Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "567",
+      "title": "Permutation in String",
+      "slug": "permutation-in-string",
+      "problemName": "0567-permutation-in-string",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/permutation-in-string/",
+      "folderPath": "LeetCode/0567-permutation-in-string/",
+      "readmePath": "LeetCode/0567-permutation-in-string/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0567-permutation-in-string.java",
+          "path": "LeetCode/0567-permutation-in-string/0567-permutation-in-string.java",
+          "sha": "99d2aa62ff2fe57bf1c3fe3c462d20ccdcd3828b",
+          "lastSyncedAt": "2026-12-17T13:03:10.171Z"
         }
       ]
     }
