@@ -5,17 +5,16 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 79 | 47 | 30 | 2 |
+| 80 | 47 | 31 | 2 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 2 days | 5 days | 43 |
+| 3 days | 5 days | 44 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-07-16 | 2 |
 | 2026-07-17 | 2 |
 | 2026-11-18 | 1 |
 | 2026-11-27 | 2 |
@@ -29,17 +28,18 @@ Contains topicwise list of solved problems.
 | 2026-12-11 | 4 |
 | 2026-12-15 | 1 |
 | 2026-12-16 | 2 |
+| 2026-12-17 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 44 | 56% |
-| String | 28 | 35% |
-| Math | 17 | 22% |
+| Array | 44 | 55% |
+| String | 29 | 36% |
+| Math | 17 | 21% |
 | Binary Search | 16 | 20% |
-| Hash Table | 15 | 19% |
-| Two Pointers | 12 | 15% |
+| Hash Table | 16 | 20% |
+| Two Pointers | 13 | 16% |
 | Sorting | 8 | 10% |
 | Bit Manipulation | 7 | 9% |
 | Dynamic Programming | 5 | 6% |
@@ -62,7 +62,7 @@ Contains topicwise list of solved problems.
 | [Dynamic Programming](Topics/dynamic-programming/) | 5 |
 | [Enumeration](Topics/enumeration/) | 2 |
 | [Greedy](Topics/greedy/) | 3 |
-| [Hash Table](Topics/hash-table/) | 15 |
+| [Hash Table](Topics/hash-table/) | 16 |
 | [Heap (Priority Queue)](Topics/heap-priority-queue/) | 2 |
 | [Knuth–Morris–Pratt Algorithm](Topics/knuth-morris-pratt-algorithm/) | 1 |
 | [Linked List](Topics/linked-list/) | 1 |
@@ -80,12 +80,12 @@ Contains topicwise list of solved problems.
 | [Recursion](Topics/recursion/) | 3 |
 | [Sieve Theory](Topics/sieve-theory/) | 1 |
 | [Simulation](Topics/simulation/) | 3 |
-| [Sliding Window](Topics/sliding-window/) | 3 |
+| [Sliding Window](Topics/sliding-window/) | 4 |
 | [Sorting](Topics/sorting/) | 8 |
 | [Stack](Topics/stack/) | 3 |
-| [String](Topics/string/) | 28 |
+| [String](Topics/string/) | 29 |
 | [String Matching](Topics/string-matching/) | 2 |
 | [Trie](Topics/trie/) | 1 |
-| [Two Pointers](Topics/two-pointers/) | 12 |
+| [Two Pointers](Topics/two-pointers/) | 13 |
 | [Z Algorithm](Topics/z-algorithm/) | 1 |
 <!---LeetHub Summary End-->
