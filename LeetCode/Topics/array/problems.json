@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-16T12:30:59.873Z",
+  "updatedAt": "2026-12-18T13:29:24.376Z",
   "problems": [
     {
       "frontendId": "1",
@@ -444,6 +444,26 @@
           "path": "LeetCode/0217-contains-duplicate/0217-contains-duplicate.java",
           "sha": "c219fe60fb1ac07339f96c3f172e5171b52168ff",
           "lastSyncedAt": "2026-12-11T16:30:01.679Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "239",
+      "title": "Sliding Window Maximum",
+      "slug": "sliding-window-maximum",
+      "problemName": "0239-sliding-window-maximum",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/sliding-window-maximum/",
+      "folderPath": "LeetCode/0239-sliding-window-maximum/",
+      "readmePath": "LeetCode/0239-sliding-window-maximum/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0239-sliding-window-maximum.java",
+          "path": "LeetCode/0239-sliding-window-maximum/0239-sliding-window-maximum.java",
+          "sha": "d873cae2661ead142c22f47aaad7f131bd1c336e",
+          "lastSyncedAt": "2026-12-18T13:29:24.376Z"
         }
       ]
     },
