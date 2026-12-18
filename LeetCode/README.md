@@ -5,7 +5,7 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 82 | 47 | 32 | 3 |
+| 83 | 47 | 33 | 3 |
 
 ## Activity
 
@@ -28,28 +28,28 @@ Contains topicwise list of solved problems.
 | 2026-12-15 | 1 |
 | 2026-12-16 | 2 |
 | 2026-12-17 | 2 |
-| 2026-12-18 | 1 |
+| 2026-12-18 | 2 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 45 | 55% |
-| String | 30 | 37% |
-| Hash Table | 17 | 21% |
-| Math | 17 | 21% |
-| Binary Search | 16 | 20% |
+| Array | 46 | 55% |
+| String | 30 | 36% |
+| Hash Table | 18 | 22% |
+| Math | 17 | 20% |
+| Binary Search | 16 | 19% |
 | Two Pointers | 13 | 16% |
 | Sorting | 8 | 10% |
-| Bit Manipulation | 7 | 9% |
-| Sliding Window | 6 | 7% |
+| Bit Manipulation | 7 | 8% |
+| Sliding Window | 7 | 8% |
 | Dynamic Programming | 5 | 6% |
 
 ## Topics
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 45 |
+| [Array](Topics/array/) | 46 |
 | [Backtracking](Topics/backtracking/) | 1 |
 | [Binary Search](Topics/binary-search/) | 16 |
 | [Bit Manipulation](Topics/bit-manipulation/) | 7 |
@@ -62,7 +62,7 @@ Contains topicwise list of solved problems.
 | [Dynamic Programming](Topics/dynamic-programming/) | 5 |
 | [Enumeration](Topics/enumeration/) | 2 |
 | [Greedy](Topics/greedy/) | 3 |
-| [Hash Table](Topics/hash-table/) | 17 |
+| [Hash Table](Topics/hash-table/) | 18 |
 | [Heap (Priority Queue)](Topics/heap-priority-queue/) | 3 |
 | [Knuth–Morris–Pratt Algorithm](Topics/knuth-morris-pratt-algorithm/) | 1 |
 | [Linked List](Topics/linked-list/) | 1 |
@@ -82,7 +82,7 @@ Contains topicwise list of solved problems.
 | [Recursion](Topics/recursion/) | 3 |
 | [Sieve Theory](Topics/sieve-theory/) | 1 |
 | [Simulation](Topics/simulation/) | 3 |
-| [Sliding Window](Topics/sliding-window/) | 6 |
+| [Sliding Window](Topics/sliding-window/) | 7 |
 | [Sorting](Topics/sorting/) | 8 |
 | [Stack](Topics/stack/) | 3 |
 | [String](Topics/string/) | 30 |
