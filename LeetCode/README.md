@@ -5,17 +5,16 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 81 | 47 | 32 | 2 |
+| 82 | 47 | 32 | 3 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 3 days | 5 days | 44 |
+| 4 days | 5 days | 45 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-07-17 | 2 |
 | 2026-11-18 | 1 |
 | 2026-11-27 | 2 |
 | 2026-11-28 | 2 |
@@ -29,12 +28,13 @@ Contains topicwise list of solved problems.
 | 2026-12-15 | 1 |
 | 2026-12-16 | 2 |
 | 2026-12-17 | 2 |
+| 2026-12-18 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 44 | 54% |
+| Array | 45 | 55% |
 | String | 30 | 37% |
 | Hash Table | 17 | 21% |
 | Math | 17 | 21% |
@@ -42,14 +42,14 @@ Contains topicwise list of solved problems.
 | Two Pointers | 13 | 16% |
 | Sorting | 8 | 10% |
 | Bit Manipulation | 7 | 9% |
+| Sliding Window | 6 | 7% |
 | Dynamic Programming | 5 | 6% |
-| Prefix Sum | 5 | 6% |
 
 ## Topics
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 44 |
+| [Array](Topics/array/) | 45 |
 | [Backtracking](Topics/backtracking/) | 1 |
 | [Binary Search](Topics/binary-search/) | 16 |
 | [Bit Manipulation](Topics/bit-manipulation/) | 7 |
@@ -63,24 +63,26 @@ Contains topicwise list of solved problems.
 | [Enumeration](Topics/enumeration/) | 2 |
 | [Greedy](Topics/greedy/) | 3 |
 | [Hash Table](Topics/hash-table/) | 17 |
-| [Heap (Priority Queue)](Topics/heap-priority-queue/) | 2 |
+| [Heap (Priority Queue)](Topics/heap-priority-queue/) | 3 |
 | [Knuth–Morris–Pratt Algorithm](Topics/knuth-morris-pratt-algorithm/) | 1 |
 | [Linked List](Topics/linked-list/) | 1 |
 | [Manacher](Topics/manacher/) | 1 |
 | [Math](Topics/math/) | 17 |
 | [Matrix](Topics/matrix/) | 2 |
 | [Memoization](Topics/memoization/) | 1 |
+| [Monotonic Queue](Topics/monotonic-queue/) | 1 |
 | [Newton's Method](Topics/newtons-method/) | 1 |
 | [Number Theory](Topics/number-theory/) | 1 |
 | [Prefix Sum](Topics/prefix-sum/) | 5 |
 | [Primality Test](Topics/primality-test/) | 1 |
 | [Prime Number Sieve](Topics/prime-number-sieve/) | 1 |
-| [Queue](Topics/queue/) | 1 |
+| [Queue](Topics/queue/) | 2 |
 | [Quickselect](Topics/quickselect/) | 1 |
+| [Range Minimum/Maximum Query](Topics/range-minimum-maximum-query/) | 1 |
 | [Recursion](Topics/recursion/) | 3 |
 | [Sieve Theory](Topics/sieve-theory/) | 1 |
 | [Simulation](Topics/simulation/) | 3 |
-| [Sliding Window](Topics/sliding-window/) | 5 |
+| [Sliding Window](Topics/sliding-window/) | 6 |
 | [Sorting](Topics/sorting/) | 8 |
 | [Stack](Topics/stack/) | 3 |
 | [String](Topics/string/) | 30 |
