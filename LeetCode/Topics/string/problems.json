@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-18T13:30:33.318Z",
+  "updatedAt": "2026-12-18T13:30:40.063Z",
   "problems": [
     {
       "frontendId": "3",
@@ -323,7 +323,7 @@
           "filename": "0387-first-unique-character-in-a-string.java",
           "path": "LeetCode/0387-first-unique-character-in-a-string/0387-first-unique-character-in-a-string.java",
           "sha": "0598c89093ccda0df8f0833443a6ce74f053f751",
-          "lastSyncedAt": "2026-12-11T16:32:56.050Z"
+          "lastSyncedAt": "2026-12-18T13:30:40.063Z"
         }
       ]
     },
