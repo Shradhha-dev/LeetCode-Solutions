@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-18T13:37:03.980Z",
+  "updatedAt": "2026-12-18T13:37:18.303Z",
   "problems": [
     {
       "frontendId": "1",
@@ -343,7 +343,7 @@
           "filename": "3866-first-unique-even-element.java",
           "path": "LeetCode/3866-first-unique-even-element/3866-first-unique-even-element.java",
           "sha": "9a2115f091c4416a9bf70da051cbe0d98c02a418",
-          "lastSyncedAt": "2026-12-10T13:40:42.595Z"
+          "lastSyncedAt": "2026-12-18T13:37:18.303Z"
         }
       ]
     }
