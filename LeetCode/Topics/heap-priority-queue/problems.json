@@ -5,7 +5,7 @@
     "name": "Heap (Priority Queue)",
     "tagId": "61050"
   },
-  "updatedAt": "2026-12-10T13:41:37.675Z",
+  "updatedAt": "2026-12-18T13:29:24.376Z",
   "problems": [
     {
       "frontendId": "215",
@@ -24,6 +24,26 @@
           "path": "LeetCode/0215-kth-largest-element-in-an-array/0215-kth-largest-element-in-an-array.java",
           "sha": "c33dfea1f90d8424f0e90510bc9ad6990d39f4f0",
           "lastSyncedAt": "2026-12-10T13:41:37.675Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "239",
+      "title": "Sliding Window Maximum",
+      "slug": "sliding-window-maximum",
+      "problemName": "0239-sliding-window-maximum",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/sliding-window-maximum/",
+      "folderPath": "LeetCode/0239-sliding-window-maximum/",
+      "readmePath": "LeetCode/0239-sliding-window-maximum/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0239-sliding-window-maximum.java",
+          "path": "LeetCode/0239-sliding-window-maximum/0239-sliding-window-maximum.java",
+          "sha": "d873cae2661ead142c22f47aaad7f131bd1c336e",
+          "lastSyncedAt": "2026-12-18T13:29:24.376Z"
         }
       ]
     },
