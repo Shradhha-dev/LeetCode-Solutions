@@ -5,7 +5,7 @@
     "name": "Prefix Sum",
     "tagId": "61068"
   },
-  "updatedAt": "2026-12-20T10:45:28.628Z",
+  "updatedAt": "2026-12-20T10:56:52.240Z",
   "problems": [
     {
       "frontendId": "209",
@@ -44,6 +44,26 @@
           "path": "LeetCode/0410-split-array-largest-sum/0410-split-array-largest-sum.java",
           "sha": "f17b582f8a38dff62f9beb2f7384bd4b469adc21",
           "lastSyncedAt": "2026-12-18T13:34:19.618Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "525",
+      "title": "Contiguous Array",
+      "slug": "contiguous-array",
+      "problemName": "0525-contiguous-array",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/contiguous-array/",
+      "folderPath": "LeetCode/0525-contiguous-array/",
+      "readmePath": "LeetCode/0525-contiguous-array/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0525-contiguous-array.java",
+          "path": "LeetCode/0525-contiguous-array/0525-contiguous-array.java",
+          "sha": "af9560537afca0c816bc033b823ee651e6573258",
+          "lastSyncedAt": "2026-12-20T10:56:52.240Z"
         }
       ]
     },
