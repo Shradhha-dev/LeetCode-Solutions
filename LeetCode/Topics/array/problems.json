@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-19T14:12:02.511Z",
+  "updatedAt": "2026-12-20T10:45:28.628Z",
   "problems": [
     {
       "frontendId": "1",
@@ -664,6 +664,26 @@
           "path": "LeetCode/0930-binary-subarrays-with-sum/0930-binary-subarrays-with-sum.java",
           "sha": "87f87450eafdc04f6b56a2a8846a5a7dc08d9b1e",
           "lastSyncedAt": "2026-12-19T14:12:02.511Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "974",
+      "title": "Subarray Sums Divisible by K",
+      "slug": "subarray-sums-divisible-by-k",
+      "problemName": "0974-subarray-sums-divisible-by-k",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/subarray-sums-divisible-by-k/",
+      "folderPath": "LeetCode/0974-subarray-sums-divisible-by-k/",
+      "readmePath": "LeetCode/0974-subarray-sums-divisible-by-k/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0974-subarray-sums-divisible-by-k.java",
+          "path": "LeetCode/0974-subarray-sums-divisible-by-k/0974-subarray-sums-divisible-by-k.java",
+          "sha": "0a08de7e76ae01e45be59e26e4e65db2a5afe51c",
+          "lastSyncedAt": "2026-12-20T10:45:28.628Z"
         }
       ]
     },
