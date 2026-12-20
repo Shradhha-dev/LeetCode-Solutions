@@ -5,18 +5,16 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 83 | 47 | 33 | 3 |
+| 85 | 47 | 35 | 3 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 4 days | 5 days | 45 |
+| 6 days | 6 days | 47 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-11-18 | 1 |
-| 2026-11-27 | 2 |
 | 2026-11-28 | 2 |
 | 2026-11-29 | 2 |
 | 2026-11-30 | 2 |
@@ -29,27 +27,29 @@ Contains topicwise list of solved problems.
 | 2026-12-16 | 2 |
 | 2026-12-17 | 2 |
 | 2026-12-18 | 2 |
+| 2026-12-19 | 1 |
+| 2026-12-20 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 46 | 55% |
-| String | 30 | 36% |
-| Hash Table | 18 | 22% |
+| Array | 48 | 56% |
+| String | 30 | 35% |
+| Hash Table | 20 | 24% |
 | Math | 17 | 20% |
 | Binary Search | 16 | 19% |
-| Two Pointers | 13 | 16% |
-| Sorting | 8 | 10% |
+| Two Pointers | 13 | 15% |
+| Sliding Window | 8 | 9% |
+| Sorting | 8 | 9% |
 | Bit Manipulation | 7 | 8% |
-| Sliding Window | 7 | 8% |
-| Dynamic Programming | 5 | 6% |
+| Prefix Sum | 7 | 8% |
 
 ## Topics
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 46 |
+| [Array](Topics/array/) | 48 |
 | [Backtracking](Topics/backtracking/) | 1 |
 | [Binary Search](Topics/binary-search/) | 16 |
 | [Bit Manipulation](Topics/bit-manipulation/) | 7 |
@@ -62,7 +62,7 @@ Contains topicwise list of solved problems.
 | [Dynamic Programming](Topics/dynamic-programming/) | 5 |
 | [Enumeration](Topics/enumeration/) | 2 |
 | [Greedy](Topics/greedy/) | 3 |
-| [Hash Table](Topics/hash-table/) | 18 |
+| [Hash Table](Topics/hash-table/) | 20 |
 | [Heap (Priority Queue)](Topics/heap-priority-queue/) | 3 |
 | [Knuth–Morris–Pratt Algorithm](Topics/knuth-morris-pratt-algorithm/) | 1 |
 | [Linked List](Topics/linked-list/) | 1 |
@@ -73,7 +73,7 @@ Contains topicwise list of solved problems.
 | [Monotonic Queue](Topics/monotonic-queue/) | 1 |
 | [Newton's Method](Topics/newtons-method/) | 1 |
 | [Number Theory](Topics/number-theory/) | 1 |
-| [Prefix Sum](Topics/prefix-sum/) | 5 |
+| [Prefix Sum](Topics/prefix-sum/) | 7 |
 | [Primality Test](Topics/primality-test/) | 1 |
 | [Prime Number Sieve](Topics/prime-number-sieve/) | 1 |
 | [Queue](Topics/queue/) | 2 |
@@ -82,7 +82,7 @@ Contains topicwise list of solved problems.
 | [Recursion](Topics/recursion/) | 3 |
 | [Sieve Theory](Topics/sieve-theory/) | 1 |
 | [Simulation](Topics/simulation/) | 3 |
-| [Sliding Window](Topics/sliding-window/) | 7 |
+| [Sliding Window](Topics/sliding-window/) | 8 |
 | [Sorting](Topics/sorting/) | 8 |
 | [Stack](Topics/stack/) | 3 |
 | [String](Topics/string/) | 30 |
