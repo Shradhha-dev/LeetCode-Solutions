@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-20T10:56:52.240Z",
+  "updatedAt": "2026-12-22T14:06:33.800Z",
   "problems": [
     {
       "frontendId": "1",
@@ -724,6 +724,26 @@
           "path": "LeetCode/1011-capacity-to-ship-packages-within-d-days/1011-capacity-to-ship-packages-within-d-days.java",
           "sha": "8873b37da0fda646dc1c8c1fd99aec69a6d4047e",
           "lastSyncedAt": "2026-12-18T13:34:45.313Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1248",
+      "title": "Count Number of Nice Subarrays",
+      "slug": "count-number-of-nice-subarrays",
+      "problemName": "1248-count-number-of-nice-subarrays",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/count-number-of-nice-subarrays/",
+      "folderPath": "LeetCode/1248-count-number-of-nice-subarrays/",
+      "readmePath": "LeetCode/1248-count-number-of-nice-subarrays/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1248-count-number-of-nice-subarrays.java",
+          "path": "LeetCode/1248-count-number-of-nice-subarrays/1248-count-number-of-nice-subarrays.java",
+          "sha": "ad917969e388f804d2394c399be54f72035437ed",
+          "lastSyncedAt": "2026-12-22T14:06:33.800Z"
         }
       ]
     },
