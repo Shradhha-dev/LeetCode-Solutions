@@ -5,7 +5,7 @@
     "name": "Prefix Sum",
     "tagId": "61068"
   },
-  "updatedAt": "2026-12-22T14:06:33.800Z",
+  "updatedAt": "2026-12-22T14:23:43.631Z",
   "problems": [
     {
       "frontendId": "209",
@@ -184,6 +184,26 @@
           "path": "LeetCode/1480-running-sum-of-1d-array/1480-running-sum-of-1d-array.java",
           "sha": "142111777ca26dad6e8ba1d374e567c9877e4d61",
           "lastSyncedAt": "2026-12-18T13:31:40.882Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1524",
+      "title": "Number of Sub-arrays With Odd Sum",
+      "slug": "number-of-sub-arrays-with-odd-sum",
+      "problemName": "1524-number-of-sub-arrays-with-odd-sum",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/number-of-sub-arrays-with-odd-sum/",
+      "folderPath": "LeetCode/1524-number-of-sub-arrays-with-odd-sum/",
+      "readmePath": "LeetCode/1524-number-of-sub-arrays-with-odd-sum/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1524-number-of-sub-arrays-with-odd-sum.java",
+          "path": "LeetCode/1524-number-of-sub-arrays-with-odd-sum/1524-number-of-sub-arrays-with-odd-sum.java",
+          "sha": "0352fed050bf9b1bf1c3317e5ba68c0e29c38a90",
+          "lastSyncedAt": "2026-12-22T14:23:43.631Z"
         }
       ]
     }
