@@ -5,7 +5,7 @@
     "name": "Dynamic Programming",
     "tagId": "13"
   },
-  "updatedAt": "2026-12-18T13:35:37.571Z",
+  "updatedAt": "2026-12-22T14:23:43.631Z",
   "problems": [
     {
       "frontendId": "5",
@@ -104,6 +104,26 @@
           "path": "LeetCode/0410-split-array-largest-sum/0410-split-array-largest-sum.java",
           "sha": "f17b582f8a38dff62f9beb2f7384bd4b469adc21",
           "lastSyncedAt": "2026-12-18T13:34:19.618Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1524",
+      "title": "Number of Sub-arrays With Odd Sum",
+      "slug": "number-of-sub-arrays-with-odd-sum",
+      "problemName": "1524-number-of-sub-arrays-with-odd-sum",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/number-of-sub-arrays-with-odd-sum/",
+      "folderPath": "LeetCode/1524-number-of-sub-arrays-with-odd-sum/",
+      "readmePath": "LeetCode/1524-number-of-sub-arrays-with-odd-sum/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1524-number-of-sub-arrays-with-odd-sum.java",
+          "path": "LeetCode/1524-number-of-sub-arrays-with-odd-sum/1524-number-of-sub-arrays-with-odd-sum.java",
+          "sha": "0352fed050bf9b1bf1c3317e5ba68c0e29c38a90",
+          "lastSyncedAt": "2026-12-22T14:23:43.631Z"
         }
       ]
     }
