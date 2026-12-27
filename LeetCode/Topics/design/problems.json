@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "design",
+    "name": "Design",
+    "tagId": "25"
+  },
+  "updatedAt": "2026-12-27T14:51:16.801Z",
+  "problems": [
+    {
+      "frontendId": "1603",
+      "title": "Design Parking System",
+      "slug": "design-parking-system",
+      "problemName": "1603-design-parking-system",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/design-parking-system/",
+      "folderPath": "LeetCode/1603-design-parking-system/",
+      "readmePath": "LeetCode/1603-design-parking-system/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1603-design-parking-system.java",
+          "path": "LeetCode/1603-design-parking-system/1603-design-parking-system.java",
+          "sha": "cdef0b9c89efcd3d331c3db9bfc0694e5d40229b",
+          "lastSyncedAt": "2026-12-27T14:51:16.801Z"
+        }
+      ]
+    }
+  ]
+}
