@@ -5,17 +5,16 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 88 | 47 | 38 | 3 |
+| 89 | 47 | 39 | 3 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 1 days | 6 days | 48 |
+| 1 days | 6 days | 49 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-11-29 | 2 |
 | 2026-11-30 | 2 |
 | 2026-12-02 | 1 |
 | 2026-12-04 | 3 |
@@ -29,15 +28,16 @@ Contains topicwise list of solved problems.
 | 2026-12-19 | 1 |
 | 2026-12-20 | 2 |
 | 2026-12-22 | 2 |
+| 2026-12-27 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 51 | 58% |
+| Array | 52 | 58% |
 | String | 30 | 34% |
 | Hash Table | 22 | 25% |
-| Math | 19 | 22% |
+| Math | 19 | 21% |
 | Binary Search | 16 | 18% |
 | Two Pointers | 13 | 15% |
 | Prefix Sum | 10 | 11% |
@@ -49,7 +49,7 @@ Contains topicwise list of solved problems.
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 51 |
+| [Array](Topics/array/) | 52 |
 | [Backtracking](Topics/backtracking/) | 1 |
 | [Binary Search](Topics/binary-search/) | 16 |
 | [Bit Manipulation](Topics/bit-manipulation/) | 7 |
@@ -58,15 +58,17 @@ Contains topicwise list of solved problems.
 | [Bucket Sort](Topics/bucket-sort/) | 1 |
 | [Counting](Topics/counting/) | 4 |
 | [Counting Sort](Topics/counting-sort/) | 1 |
-| [Design](Topics/design/) | 1 |
+| [Data Stream](Topics/data-stream/) | 1 |
+| [Design](Topics/design/) | 2 |
 | [Divide and Conquer](Topics/divide-and-conquer/) | 3 |
+| [Doubly-Linked List](Topics/doubly-linked-list/) | 1 |
 | [Dynamic Programming](Topics/dynamic-programming/) | 6 |
 | [Enumeration](Topics/enumeration/) | 2 |
 | [Greedy](Topics/greedy/) | 3 |
 | [Hash Table](Topics/hash-table/) | 22 |
 | [Heap (Priority Queue)](Topics/heap-priority-queue/) | 3 |
 | [Knuth–Morris–Pratt Algorithm](Topics/knuth-morris-pratt-algorithm/) | 1 |
-| [Linked List](Topics/linked-list/) | 1 |
+| [Linked List](Topics/linked-list/) | 2 |
 | [Manacher](Topics/manacher/) | 1 |
 | [Math](Topics/math/) | 19 |
 | [Matrix](Topics/matrix/) | 2 |
@@ -85,7 +87,7 @@ Contains topicwise list of solved problems.
 | [Simulation](Topics/simulation/) | 4 |
 | [Sliding Window](Topics/sliding-window/) | 9 |
 | [Sorting](Topics/sorting/) | 8 |
-| [Stack](Topics/stack/) | 3 |
+| [Stack](Topics/stack/) | 4 |
 | [String](Topics/string/) | 30 |
 | [String Matching](Topics/string-matching/) | 2 |
 | [Trie](Topics/trie/) | 1 |
