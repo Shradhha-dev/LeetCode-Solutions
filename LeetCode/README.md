@@ -5,17 +5,16 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 89 | 47 | 39 | 3 |
+| 90 | 47 | 40 | 3 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 1 days | 6 days | 49 |
+| 1 days | 6 days | 50 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-11-30 | 2 |
 | 2026-12-02 | 1 |
 | 2026-12-04 | 3 |
 | 2026-12-07 | 4 |
@@ -29,18 +28,19 @@ Contains topicwise list of solved problems.
 | 2026-12-20 | 2 |
 | 2026-12-22 | 2 |
 | 2026-12-27 | 1 |
+| 2026-12-30 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 52 | 58% |
-| String | 30 | 34% |
-| Hash Table | 22 | 25% |
+| Array | 53 | 59% |
+| String | 30 | 33% |
+| Hash Table | 22 | 24% |
 | Math | 19 | 21% |
 | Binary Search | 16 | 18% |
-| Two Pointers | 13 | 15% |
-| Prefix Sum | 10 | 11% |
+| Two Pointers | 13 | 14% |
+| Prefix Sum | 11 | 12% |
 | Sliding Window | 9 | 10% |
 | Sorting | 8 | 9% |
 | Bit Manipulation | 7 | 8% |
@@ -49,7 +49,7 @@ Contains topicwise list of solved problems.
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 52 |
+| [Array](Topics/array/) | 53 |
 | [Backtracking](Topics/backtracking/) | 1 |
 | [Binary Search](Topics/binary-search/) | 16 |
 | [Bit Manipulation](Topics/bit-manipulation/) | 7 |
@@ -76,7 +76,7 @@ Contains topicwise list of solved problems.
 | [Monotonic Queue](Topics/monotonic-queue/) | 1 |
 | [Newton's Method](Topics/newtons-method/) | 1 |
 | [Number Theory](Topics/number-theory/) | 1 |
-| [Prefix Sum](Topics/prefix-sum/) | 10 |
+| [Prefix Sum](Topics/prefix-sum/) | 11 |
 | [Primality Test](Topics/primality-test/) | 1 |
 | [Prime Number Sieve](Topics/prime-number-sieve/) | 1 |
 | [Queue](Topics/queue/) | 2 |
