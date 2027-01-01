@@ -5,7 +5,7 @@
     "name": "Design",
     "tagId": "25"
   },
-  "updatedAt": "2027-01-01T16:22:03.692Z",
+  "updatedAt": "2027-01-01T16:22:31.850Z",
   "problems": [
     {
       "frontendId": "1472",
@@ -43,7 +43,7 @@
           "filename": "1603-design-parking-system.java",
           "path": "LeetCode/1603-design-parking-system/1603-design-parking-system.java",
           "sha": "cdef0b9c89efcd3d331c3db9bfc0694e5d40229b",
-          "lastSyncedAt": "2026-12-27T14:51:16.801Z"
+          "lastSyncedAt": "2027-01-01T16:22:31.850Z"
         }
       ]
     }
