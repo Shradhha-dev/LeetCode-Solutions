@@ -5,7 +5,7 @@
     "name": "Sliding Window",
     "tagId": "55821"
   },
-  "updatedAt": "2027-01-01T16:23:32.279Z",
+  "updatedAt": "2027-01-01T16:23:40.885Z",
   "problems": [
     {
       "frontendId": "3",
@@ -63,7 +63,7 @@
           "filename": "0239-sliding-window-maximum.java",
           "path": "LeetCode/0239-sliding-window-maximum/0239-sliding-window-maximum.java",
           "sha": "d873cae2661ead142c22f47aaad7f131bd1c336e",
-          "lastSyncedAt": "2026-12-18T13:29:24.376Z"
+          "lastSyncedAt": "2027-01-01T16:23:40.885Z"
         }
       ]
     },
