@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2027-01-01T16:21:25.573Z",
+  "updatedAt": "2027-01-01T16:21:36.279Z",
   "problems": [
     {
       "frontendId": "1",
@@ -463,7 +463,7 @@
           "filename": "0238-product-of-array-except-self.java",
           "path": "LeetCode/0238-product-of-array-except-self/0238-product-of-array-except-self.java",
           "sha": "59144f304f68b1d7aafddd764a48d1513d1d7bda",
-          "lastSyncedAt": "2026-12-30T18:01:14.115Z"
+          "lastSyncedAt": "2027-01-01T16:21:36.279Z"
         }
       ]
     },
