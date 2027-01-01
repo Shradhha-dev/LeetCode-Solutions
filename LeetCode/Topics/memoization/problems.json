@@ -5,7 +5,7 @@
     "name": "Memoization",
     "tagId": "33"
   },
-  "updatedAt": "2026-12-18T13:32:04.734Z",
+  "updatedAt": "2027-01-01T16:21:47.707Z",
   "problems": [
     {
       "frontendId": "70",
@@ -24,6 +24,26 @@
           "path": "LeetCode/0070-climbing-stairs/0070-climbing-stairs.java",
           "sha": "78f4aa6078912cdd13ae306770501a522465f84f",
           "lastSyncedAt": "2026-12-18T13:32:04.734Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "509",
+      "title": "Fibonacci Number",
+      "slug": "fibonacci-number",
+      "problemName": "0509-fibonacci-number",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/fibonacci-number/",
+      "folderPath": "LeetCode/0509-fibonacci-number/",
+      "readmePath": "LeetCode/0509-fibonacci-number/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0509-fibonacci-number.java",
+          "path": "LeetCode/0509-fibonacci-number/0509-fibonacci-number.java",
+          "sha": "916d73a12d2003477479b03b2d8cabc428148853",
+          "lastSyncedAt": "2027-01-01T16:21:47.707Z"
         }
       ]
     }
