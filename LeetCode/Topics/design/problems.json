@@ -5,7 +5,7 @@
     "name": "Design",
     "tagId": "25"
   },
-  "updatedAt": "2026-12-27T16:11:34.106Z",
+  "updatedAt": "2027-01-01T16:22:03.692Z",
   "problems": [
     {
       "frontendId": "1472",
@@ -23,7 +23,7 @@
           "filename": "1472-design-browser-history.java",
           "path": "LeetCode/1472-design-browser-history/1472-design-browser-history.java",
           "sha": "713758fc975dabee00a2f20a89e4375590c49392",
-          "lastSyncedAt": "2026-12-27T16:11:34.106Z"
+          "lastSyncedAt": "2027-01-01T16:22:03.692Z"
         }
       ]
     },
