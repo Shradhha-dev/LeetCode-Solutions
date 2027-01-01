@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2027-01-01T16:23:10.525Z",
+  "updatedAt": "2027-01-01T16:23:17.954Z",
   "problems": [
     {
       "frontendId": "1",
@@ -383,7 +383,7 @@
           "filename": "0974-subarray-sums-divisible-by-k.java",
           "path": "LeetCode/0974-subarray-sums-divisible-by-k/0974-subarray-sums-divisible-by-k.java",
           "sha": "0a08de7e76ae01e45be59e26e4e65db2a5afe51c",
-          "lastSyncedAt": "2026-12-20T10:45:28.628Z"
+          "lastSyncedAt": "2027-01-01T16:23:17.954Z"
         }
       ]
     },
